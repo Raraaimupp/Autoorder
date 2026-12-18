@@ -26869,6 +26869,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "7552414182",
+      "username": "@vinzpaansih",
+      "name": "ᯓ𝗦𝗭𝗘㊋(⩇⩇:⩇⩇) 𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭",
+      "first_start": "Jumat, 18 Desember 2026 pukul 22.27.45",
+      "last_start": "Jumat, 18 Desember 2026 pukul 22.27.45",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28334,7 +28344,7 @@
     }
   ],
   "total_start": 6272,
-  "total_users": 2687,
+  "total_users": 2688,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
