@@ -26889,6 +26889,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8780593722",
+      "username": "@AboutAkyzen",
+      "name": "⏤͟͟͞͞𝐃𝐂𝐌𝐓 || 𝘼𝙗𝙤𝙪𝙩 𝘼𝙠𝙮𝙯𝙚𝙣",
+      "first_start": "Jumat, 18 Desember 2026 pukul 23.22.29",
+      "last_start": "Jumat, 18 Desember 2026 pukul 23.22.30",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28353,8 +28363,8 @@
       "at": 1797581567109
     }
   ],
-  "total_start": 6272,
-  "total_users": 2689,
+  "total_start": 6273,
+  "total_users": 2690,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
