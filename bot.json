@@ -26729,6 +26729,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "1473272174",
+      "username": "@marzora",
+      "name": "𝘔𝘢𝘳𝘻 𝘚𝘦𝘳𝘪𝘯𝘨 𝘒𝘦𝘵𝘪𝘥𝘶𝘳𝘢𝘯 (jarang on)",
+      "first_start": "Jumat, 18 Desember 2026 pukul 20.08.29",
+      "last_start": "Jumat, 18 Desember 2026 pukul 20.08.30",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28193,8 +28203,8 @@
       "at": 1797581567109
     }
   ],
-  "total_start": 6263,
-  "total_users": 2673,
+  "total_start": 6264,
+  "total_users": 2674,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
