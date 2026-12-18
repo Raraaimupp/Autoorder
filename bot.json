@@ -26839,6 +26839,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8837710117",
+      "username": "@AKMALSTORE18",
+      "name": "开发者 || 𝘼𝙠𝙢𝙖𝙡 𝙈𝙖𝙧𝙠𝙚𝙩 𝘿𝙚𝙫𝙚𝙡𝙤𝙥𝙚𝙧 </> [OPEN]",
+      "first_start": "Jumat, 18 Desember 2026 pukul 21.15.48",
+      "last_start": "Jumat, 18 Desember 2026 pukul 21.15.50",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28303,8 +28313,8 @@
       "at": 1797581567109
     }
   ],
-  "total_start": 6268,
-  "total_users": 2684,
+  "total_start": 6269,
+  "total_users": 2685,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
