@@ -26799,6 +26799,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "1419093289",
+      "username": "@Shadowreaper19",
+      "name": "└──➤ забытая душа# 𝕱𝖔𝖗𝖌𝖔𝖙𝖙𝖊𝖓 𝕾𝖔𝖚𝖑",
+      "first_start": "Jumat, 18 Desember 2026 pukul 20.35.28",
+      "last_start": "Jumat, 18 Desember 2026 pukul 20.35.28",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28263,8 +28273,8 @@
       "at": 1797581567109
     }
   ],
-  "total_start": 6264,
-  "total_users": 2680,
+  "total_start": 6265,
+  "total_users": 2681,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
