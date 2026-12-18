@@ -207,8 +207,8 @@
       "first_start": "Kamis, 30 April 2026 pukul 19.14.03",
       "last_start": "Kamis, 30 April 2026 pukul 22.03.00",
       "total_start": 3,
-      "balance": 0,
-      "balance_updated_at": 0
+      "balance": 2200,
+      "balance_updated_at": 1796742769391
     },
     {
       "id": "7393465271",
@@ -1147,8 +1147,8 @@
       "first_start": "Jumat, 1 Mei 2026 pukul 17.04.34",
       "last_start": "Rabu, 5 Agustus 2026 pukul 22.59.21",
       "total_start": 5,
-      "balance": 5000,
-      "balance_updated_at": 1792831386476
+      "balance": 65000,
+      "balance_updated_at": 1796966308131
     },
     {
       "id": "7643547637",
@@ -3277,8 +3277,8 @@
       "first_start": "Minggu, 3 Mei 2026 pukul 14.14.24",
       "last_start": "Kamis, 24 September 2026 pukul 14.13.19",
       "total_start": 2,
-      "balance": 0,
-      "balance_updated_at": 1792485145599
+      "balance": 200,
+      "balance_updated_at": 1793538919156
     },
     {
       "id": "7176460743",
@@ -5017,8 +5017,8 @@
       "first_start": "Rabu, 6 Mei 2026 pukul 09.18.04",
       "last_start": "Jumat, 12 Juni 2026 pukul 07.39.41",
       "total_start": 5,
-      "balance": 0,
-      "balance_updated_at": 0
+      "balance": 5000,
+      "balance_updated_at": 1794209355247
     },
     {
       "id": "8536262308",
@@ -7917,8 +7917,8 @@
       "first_start": "Sabtu, 16 Mei 2026 pukul 19.51.31",
       "last_start": "Minggu, 14 Juni 2026 pukul 22.11.29",
       "total_start": 3,
-      "balance": 0,
-      "balance_updated_at": 0
+      "balance": 1000,
+      "balance_updated_at": 1796464736622
     },
     {
       "id": "7189794528",
@@ -12507,8 +12507,8 @@
       "first_start": "Selasa, 2 Juni 2026 pukul 19.43.48",
       "last_start": "Sabtu, 19 September 2026 pukul 22.13.14",
       "total_start": 8,
-      "balance": 0,
-      "balance_updated_at": 1793295767131
+      "balance": 1000,
+      "balance_updated_at": 1797004484553
     },
     {
       "id": "8123062489",
@@ -14617,8 +14617,8 @@
       "first_start": "Senin, 22 Juni 2026 pukul 10.24.47",
       "last_start": "Senin, 28 September 2026 pukul 21.51.35",
       "total_start": 23,
-      "balance": 3500,
-      "balance_updated_at": 1792167236903
+      "balance": 0,
+      "balance_updated_at": 1793552183132
     },
     {
       "id": "7265615781",
@@ -16217,8 +16217,8 @@
       "first_start": "Kamis, 6 Agustus 2026 pukul 06.46.22",
       "last_start": "Kamis, 6 Agustus 2026 pukul 06.46.22",
       "total_start": 1,
-      "balance": 0,
-      "balance_updated_at": 0
+      "balance": 500,
+      "balance_updated_at": 1796970283397
     },
     {
       "id": "8622431344",
@@ -16407,8 +16407,8 @@
       "first_start": "Minggu, 9 Agustus 2026 pukul 13.06.20",
       "last_start": "Kamis, 13 Agustus 2026 pukul 15.10.00",
       "total_start": 5,
-      "balance": 0,
-      "balance_updated_at": 0
+      "balance": 800,
+      "balance_updated_at": 1795880335381
     },
     {
       "id": "7113463459",
@@ -16618,7 +16618,7 @@
       "last_start": "Sabtu, 26 September 2026 pukul 06.21.55",
       "total_start": 10,
       "balance": 0,
-      "balance_updated_at": 0
+      "balance_updated_at": 1794934905970
     },
     {
       "id": "8797136949",
@@ -20938,7 +20938,7 @@
       "last_start": "Rabu, 7 Oktober 2026 pukul 18.51.22",
       "total_start": 0,
       "balance": 0,
-      "balance_updated_at": 0
+      "balance_updated_at": 1795111626332
     },
     {
       "id": "8232149339",
@@ -21387,8 +21387,8 @@
       "first_start": "Minggu, 11 Oktober 2026 pukul 16.07.21",
       "last_start": "Minggu, 11 Oktober 2026 pukul 16.07.21",
       "total_start": 0,
-      "balance": 2000,
-      "balance_updated_at": 1792913448985
+      "balance": 0,
+      "balance_updated_at": 1793781318137
     },
     {
       "id": "6984979884",
@@ -21988,7 +21988,7 @@
       "last_start": "Rabu, 21 Oktober 2026 pukul 09.11.48",
       "total_start": 0,
       "balance": 200,
-      "balance_updated_at": 1792663808935
+      "balance_updated_at": 1794462408452
     },
     {
       "id": "7537566761",
@@ -22669,6 +22669,4056 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8733022935",
+      "username": "@zannalok",
+      "name": "Zenn|Blast1,2/1",
+      "first_start": "Sabtu, 31 Oktober 2026 pukul 17.59.47",
+      "last_start": "Sabtu, 31 Oktober 2026 pukul 17.59.47",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7705334996",
+      "username": "@kyoumauewe",
+      "name": "这 ⸸𝑿𝒗𝒂𝒏𝒆𝒔𝒄𝒕 乂 𝑲𝒚𝒐𝒖",
+      "first_start": "Sabtu, 31 Oktober 2026 pukul 21.30.30",
+      "last_start": "Rabu, 4 November 2026 pukul 19.16.34",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7886630384",
+      "username": "@CRITIX_HANZZ",
+      "name": "⏤͟͟͞͞𝐂𝐑𝐈𝐓𝐈𝐗 ||hanzz",
+      "first_start": "Sabtu, 31 Oktober 2026 pukul 21.44.07",
+      "last_start": "Sabtu, 31 Oktober 2026 pukul 21.44.08",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8852711876",
+      "username": "@astruyofc_code_id",
+      "name": "astruyofc code id",
+      "first_start": "Sabtu, 31 Oktober 2026 pukul 22.28.22",
+      "last_start": "Sabtu, 31 Oktober 2026 pukul 22.28.23",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5264447121",
+      "username": "@supercops_pro",
+      "name": "Rifqi",
+      "first_start": "Sabtu, 31 Oktober 2026 pukul 23.05.20",
+      "last_start": "Sabtu, 31 Oktober 2026 pukul 23.05.21",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8911243271",
+      "username": "@zeaownchic",
+      "name": "@zeabaik",
+      "first_start": "Senin, 2 November 2026 pukul 10.40.07",
+      "last_start": "Senin, 2 November 2026 pukul 10.40.07",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7783372682",
+      "username": "@hyduph",
+      "name": "Hͮ͑ ̴͔͕͓̖͓̼̑̉̄̂̓̉ͭͪ͗ͪͣ͌̅̅͗̽ͥ̅͡҉̷̴̡̢̛́́͜͟͟͢͡͠A̍ͮ̐ͯ ̼̻̖͈̮̠̔̆ͥ̓̐ͣ̄ͅ gͤ͑̅̇̏ ͩ̈ͬͨ̑̾̔̋̑ͦ̍̆͋̋̒̍ͯ̈́͒ͭ̋͊͋ ̵̶̷̸̶̴̸̷̨̢̠̥͔̱̤̗̠̑̀́̀̕͘̕͜͟͢͢͜͟͡͝͡",
+      "first_start": "Senin, 2 November 2026 pukul 17.15.26",
+      "last_start": "Senin, 2 November 2026 pukul 17.15.26",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8384423446",
+      "username": "@maaklou",
+      "name": "senav",
+      "first_start": "Senin, 2 November 2026 pukul 17.17.54",
+      "last_start": "Senin, 2 November 2026 pukul 17.58.49",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8805385804",
+      "username": "@ALZISHEREEE",
+      "name": "ALZISHEREEE",
+      "first_start": "Senin, 2 November 2026 pukul 17.25.54",
+      "last_start": "Senin, 2 November 2026 pukul 17.25.54",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8213944368",
+      "username": "@official_monzo_support_banki823",
+      "name": "Support Monzo Banking Service",
+      "first_start": "Senin, 2 November 2026 pukul 17.45.24",
+      "last_start": "Senin, 2 November 2026 pukul 17.45.24",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7701561151",
+      "username": "@PLER7Z",
+      "name": "⸸ 𝒙𝒗𝒂𝒏̌𝒆𝒔𝒄𝒕 𝒄𝒐𝒛𝒛𝒚 #4Tos /〢α𝐦̰𝐨̰𝗿ყყ#77",
+      "first_start": "Selasa, 3 November 2026 pukul 10.28.03",
+      "last_start": "Sabtu, 21 November 2026 pukul 20.37.38",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1750158960",
+      "username": "@flowzyp",
+      "name": "𝒇𝒍𝒐𝒘` 𝒔𝒎𝒛𝒛",
+      "first_start": "Selasa, 3 November 2026 pukul 10.40.46",
+      "last_start": "Selasa, 3 November 2026 pukul 10.40.47",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7626553612",
+      "username": "@Kyouxstecu",
+      "name": "这 𝑬𝒊𝒛𝒆𝒏𝒙 乂",
+      "first_start": "Rabu, 4 November 2026 pukul 19.16.54",
+      "last_start": "Rabu, 4 November 2026 pukul 19.17.15",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1645182982",
+      "username": "@lusapampury",
+      "name": "𝑿𝒗𝒂𝒏̌𝒆𝒔𝒄𝒕 ꒦𝑲𝒚𝒆𝒆𝒆 变",
+      "first_start": "Kamis, 5 November 2026 pukul 11.04.26",
+      "last_start": "Kamis, 5 November 2026 pukul 11.04.27",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1894341473",
+      "username": "@zeenXorder",
+      "name": "®𝘇𝗲𝗲𝗻𝗫𝗼𝗿𝗱𝗲𝗿",
+      "first_start": "Kamis, 5 November 2026 pukul 14.16.32",
+      "last_start": "Kamis, 5 November 2026 pukul 14.16.33",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8611141074",
+      "username": "@xenoxx_md",
+      "name": "</> 『 𝙓 𝛯 Ͷ 𖥕 𝗫 𝗫 𝗢𝗳𝗳𝗶𝗰𝗶𝗮𝗹 』 ♞",
+      "first_start": "Jumat, 6 November 2026 pukul 18.26.06",
+      "last_start": "Jumat, 6 November 2026 pukul 18.26.06",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6688835806",
+      "username": "@albert8998",
+      "name": "Albert",
+      "first_start": "Sabtu, 7 November 2026 pukul 09.05.42",
+      "last_start": "Sabtu, 7 November 2026 pukul 09.05.42",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8770332768",
+      "username": "@KelvinRiz",
+      "name": "KelvinRiz",
+      "first_start": "Sabtu, 7 November 2026 pukul 09.28.34",
+      "last_start": "Sabtu, 7 November 2026 pukul 09.28.34",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1233455001",
+      "username": "@SQUITWORD01",
+      "name": "╋ 𝘾𝙊𝙉𝙕",
+      "first_start": "Minggu, 8 November 2026 pukul 00.51.55",
+      "last_start": "Selasa, 24 November 2026 pukul 21.11.56",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8763545048",
+      "username": "@rapxzishere",
+      "name": "R?",
+      "first_start": "Minggu, 8 November 2026 pukul 11.47.14",
+      "last_start": "Jumat, 27 November 2026 pukul 12.30.08",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1400823231",
+      "username": "@BizxxNotDev1",
+      "name": "𝐵𝐼𝑍𝑋𝑋 𝐼'𝑀 𝐵𝐴𝐶𝐾",
+      "first_start": "Minggu, 8 November 2026 pukul 16.27.13",
+      "last_start": "Minggu, 8 November 2026 pukul 16.27.35",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8384577617",
+      "username": "@Nandadada",
+      "name": "ZzZnanda Nanda",
+      "first_start": "Minggu, 8 November 2026 pukul 16.46.05",
+      "last_start": "Minggu, 8 November 2026 pukul 16.46.05",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7803608283",
+      "username": "@retro9899",
+      "name": "Retro",
+      "first_start": "Minggu, 8 November 2026 pukul 22.15.13",
+      "last_start": "Minggu, 8 November 2026 pukul 22.15.29",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7860745671",
+      "username": "@fiinnerr",
+      "name": "fainner",
+      "first_start": "Minggu, 8 November 2026 pukul 23.08.25",
+      "last_start": "Minggu, 8 November 2026 pukul 23.08.26",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7955635625",
+      "username": "@edzardicv",
+      "name": "Edzard Clovis",
+      "first_start": "Senin, 9 November 2026 pukul 00.45.34",
+      "last_start": "Senin, 9 November 2026 pukul 00.45.47",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8696180637",
+      "username": "@Xixou_1",
+      "name": ">⁠.⁠<RalZz(⁠ノ⁠ಠ⁠益⁠ಠ⁠)⁠ノ⁠彡⁠┻",
+      "first_start": "Senin, 9 November 2026 pukul 11.42.50",
+      "last_start": "Senin, 9 November 2026 pukul 11.42.51",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7975579066",
+      "username": "Tidak ada",
+      "name": "ТЧ.ШАФИЕВ",
+      "first_start": "Senin, 9 November 2026 pukul 15.35.18",
+      "last_start": "Rabu, 11 November 2026 pukul 22.35.57",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8990964404",
+      "username": "@Kaylaaaaaaaaaaaaaa",
+      "name": "Kaylaaww",
+      "first_start": "Senin, 9 November 2026 pukul 18.27.29",
+      "last_start": "Senin, 9 November 2026 pukul 18.27.30",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8403448092",
+      "username": "@epinnror",
+      "name": "epin suka lu ( CEK BIO )",
+      "first_start": "Senin, 9 November 2026 pukul 18.30.58",
+      "last_start": "Sabtu, 12 Desember 2026 pukul 23.21.51",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8539729676",
+      "username": "@Rockin_cece",
+      "name": "£u¢k` u",
+      "first_start": "Senin, 9 November 2026 pukul 18.35.03",
+      "last_start": "Senin, 9 November 2026 pukul 18.35.07",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8831037948",
+      "username": "Tidak ada",
+      "name": "LEGA",
+      "first_start": "Senin, 9 November 2026 pukul 22.06.10",
+      "last_start": "Senin, 9 November 2026 pukul 22.06.57",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8803520961",
+      "username": "@Zephyruscode",
+      "name": "𝙕𝙀𝙋𝙃𝙔𝙍𝙐𝙎𝘾𝙊𝘿𝙀 | 𝘾𝙇𝙊𝙐𝘿𝙄𝘿 [ 𝙊𝙋𝙀𝙉 𝙑𝙋𝙎 𝙇𝙀𝙂𝘼𝙇 & 𝙄𝙇𝙀𝙂𝘼𝙇 ]",
+      "first_start": "Selasa, 10 November 2026 pukul 14.05.44",
+      "last_start": "Sabtu, 21 November 2026 pukul 08.18.28",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7357462540",
+      "username": "@LyoraFox",
+      "name": "ilysmЛис.",
+      "first_start": "Selasa, 10 November 2026 pukul 14.08.47",
+      "last_start": "Selasa, 10 November 2026 pukul 14.08.47",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6742560069",
+      "username": "@topsampas",
+      "name": "⏤͟͞͞dikznotdev",
+      "first_start": "Selasa, 10 November 2026 pukul 14.11.09",
+      "last_start": "Selasa, 10 November 2026 pukul 14.11.39",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8470899843",
+      "username": "@Pananelekkk",
+      "name": "Jeckowi",
+      "first_start": "Selasa, 10 November 2026 pukul 17.19.31",
+      "last_start": "Selasa, 10 November 2026 pukul 17.19.47",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8697959866",
+      "username": "@HamxyzMods",
+      "name": "—𝘏𝘢𝘮𝘻𝘹𝘺𝘻!¡ • 𝗕𝗼𝗻𝘁𝗲𝗻!𝘇",
+      "first_start": "Selasa, 10 November 2026 pukul 19.28.03",
+      "last_start": "Selasa, 10 November 2026 pukul 19.54.13",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "2119237905",
+      "username": "@clicksajaa",
+      "name": "Mãnevzzɪ᪻ͥᷱ᷍ ん",
+      "first_start": "Rabu, 11 November 2026 pukul 13.56.28",
+      "last_start": "Rabu, 11 November 2026 pukul 13.57.14",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1281451884",
+      "username": "@shrsiie",
+      "name": "shersi || open reseller",
+      "first_start": "Rabu, 11 November 2026 pukul 17.17.57",
+      "last_start": "Rabu, 11 November 2026 pukul 17.17.58",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8610083794",
+      "username": "@ZyenMwmekk",
+      "name": "ᯓ𝙕𝙮𝙚𝙣𝙈𝙬𝙢𝙚𝙠⏤͟͟𝐗𝟒",
+      "first_start": "Rabu, 11 November 2026 pukul 17.26.27",
+      "last_start": "Rabu, 11 November 2026 pukul 17.26.28",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8645726396",
+      "username": "@devazzaxrat2",
+      "name": "—_DEVAZZAXRAT_—🕷️",
+      "first_start": "Rabu, 11 November 2026 pukul 18.51.24",
+      "last_start": "Rabu, 11 November 2026 pukul 18.51.41",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8306752132",
+      "username": "@Rafzzxxxx",
+      "name": "¥oaimo|𝐕𝐄𝐍𝐈𝐗|ꜱꜱᴛ|𝚌𝚑𝚒𝚌𝚔𝚎𝚗666",
+      "first_start": "Rabu, 11 November 2026 pukul 20.26.57",
+      "last_start": "Rabu, 11 November 2026 pukul 20.26.58",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7718361935",
+      "username": "@Benkei01",
+      "name": "々𝔅𝔈𝔑𝔎𝔈ℑ々 ....",
+      "first_start": "Kamis, 12 November 2026 pukul 07.49.51",
+      "last_start": "Kamis, 12 November 2026 pukul 07.49.56",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6793592790",
+      "username": "@Polcebans",
+      "name": ".𝘢𝘴𝘺𝘯𝘤 𝑹𝒐𝒚𝒂𝒍𝒕𝒚",
+      "first_start": "Kamis, 12 November 2026 pukul 08.28.31",
+      "last_start": "Kamis, 12 November 2026 pukul 08.28.31",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7041832555",
+      "username": "@AlwaysXynnn",
+      "name": "ϟ 𝒙𝒚𝒏𝒏𝒏",
+      "first_start": "Kamis, 12 November 2026 pukul 08.30.06",
+      "last_start": "Kamis, 12 November 2026 pukul 08.30.12",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7872563795",
+      "username": "@wanglin_hxs",
+      "name": "wanglin _hxs",
+      "first_start": "Kamis, 12 November 2026 pukul 16.46.57",
+      "last_start": "Kamis, 12 November 2026 pukul 16.48.31",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7967180563",
+      "username": "@Vrzivv",
+      "name": "𝘒𝘢𝘻𝘦𝘦. #Välrène#𝐅𝐋",
+      "first_start": "Kamis, 12 November 2026 pukul 16.49.00",
+      "last_start": "Kamis, 12 November 2026 pukul 16.49.17",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8739832766",
+      "username": "@policetop3bans",
+      "name": "𝐌𝐨𝐨𝐧𝐳𝐲 𖣂",
+      "first_start": "Kamis, 12 November 2026 pukul 18.12.50",
+      "last_start": "Kamis, 12 November 2026 pukul 18.12.50",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8623632423",
+      "username": "@Ranzzstr14",
+      "name": "Ranzzstr • 𝑴𝒆𝒛𝒛𝒂𝒍𝒖𝒏𝒂",
+      "first_start": "Kamis, 12 November 2026 pukul 20.32.02",
+      "last_start": "Kamis, 12 November 2026 pukul 20.32.06",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7647663543",
+      "username": "@null4d",
+      "name": "✟ 𝑳 𝑶 𝑺 𝑵𝑶𝑻 𝑲𝒀𝒀 𝑺𝑻𝑨𝑹𝑳𝑰𝑮𝑯𝑻",
+      "first_start": "Kamis, 12 November 2026 pukul 21.56.44",
+      "last_start": "Kamis, 12 November 2026 pukul 21.56.45",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8966733694",
+      "username": "@RyoOffc",
+      "name": "𝙄^𝙢 𝙍𝙮𝙤 𝙳`𝙽𝟷𝙺𝙰 [\"Fks Rl\"]",
+      "first_start": "Kamis, 12 November 2026 pukul 22.59.21",
+      "last_start": "Jumat, 18 Desember 2026 pukul 12.55.42",
+      "total_start": 4,
+      "balance": 0,
+      "balance_updated_at": 1796914542587
+    },
+    {
+      "id": "1454658610",
+      "username": "@koalai",
+      "name": "Anya.",
+      "first_start": "Jumat, 13 November 2026 pukul 08.25.38",
+      "last_start": "Jumat, 13 November 2026 pukul 08.25.40",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8664656694",
+      "username": "@KaizenDevIT",
+      "name": "CEO SAMSUNG",
+      "first_start": "Jumat, 13 November 2026 pukul 11.32.06",
+      "last_start": "Jumat, 13 November 2026 pukul 11.32.06",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7255989319",
+      "username": "@Wanzzydev",
+      "name": "『 𝗪𝗮𝗻𝘇𝘇𝘆 』 𝗬𝗼𝗶𝗰𝗵𝗶",
+      "first_start": "Jumat, 13 November 2026 pukul 16.02.48",
+      "last_start": "Jumat, 13 November 2026 pukul 16.02.49",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5161224322",
+      "username": "@reealh4mzz",
+      "name": "『𝐑𝐄𝐀𝐋』𝐇𝐀𝐌𝐙 𖤍 𝑴𝒆𝒛𝒛𝒂𝒍𝒖𝒏𝒂",
+      "first_start": "Jumat, 13 November 2026 pukul 20.27.34",
+      "last_start": "Jumat, 13 November 2026 pukul 20.27.34",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8737684896",
+      "username": "@RixzOfficial3",
+      "name": "￴⏤͟͟͞͞𝙍𝙞𝙭𝙯𝙊𝙛𝙛𝙞𝙘𝙞𝙖𝙡 • 𝑴𝒆𝒛𝒛𝒂𝒍𝒖𝒏𝒂 🇲🇾",
+      "first_start": "Sabtu, 14 November 2026 pukul 12.33.08",
+      "last_start": "Sabtu, 14 November 2026 pukul 12.33.09",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8830967443",
+      "username": "@JustCallMeBila",
+      "name": "𝑾𝒊𝒍𝒛𝒛 𝑿 𝑩𝒊𝒃𝒊𝒍 𝐀𝐭𝐝𝐁❂𝐘𝐒 #𝐗𝐄𝐑 #4Tos",
+      "first_start": "Sabtu, 14 November 2026 pukul 22.38.15",
+      "last_start": "Selasa, 17 November 2026 pukul 16.18.52",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1570688103",
+      "username": "@niorniehhhh",
+      "name": "𝗻𝗶𝗼𝗿𝗿𝗿 𝘁𝗮𝗺𝘃𝗮𝗻𝗻",
+      "first_start": "Minggu, 15 November 2026 pukul 09.14.12",
+      "last_start": "Minggu, 15 November 2026 pukul 09.14.12",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8867921751",
+      "username": "@yannnllzy",
+      "name": "— yánnyz",
+      "first_start": "Minggu, 15 November 2026 pukul 10.23.08",
+      "last_start": "Minggu, 15 November 2026 pukul 10.23.08",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7401004465",
+      "username": "@arikece",
+      "name": "◤𝔄ℜℑ◢ꪝˈ⃝ˈ⃝ˈ⃝ˈ⃝ˈ⃝ˈ⃝ˈ⃝ˈ⃝ˈ⃝ˈ⃝ˈ⃝ˈ⃝ˈ⃝ˈ⃝ˈ𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯ˈ𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯(⩇⩇:⩇⩇)",
+      "first_start": "Minggu, 15 November 2026 pukul 16.48.55",
+      "last_start": "Minggu, 15 November 2026 pukul 16.48.55",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8813476146",
+      "username": "@Lyanz_Reals",
+      "name": "ⓘ𝜤'𝒎ᯓLyanzZ⏤͟͟͞͞𝐗 WangCapPᯓ (⩇⩇:⩇⩇) 𝙍𝙚𝙖𝙡™𝐎𝐧𝐞𝟔𝟔#𝐁𝐨𝐲𝐬亗 𝗼𝗳𝗳𝗶𝗰𝗶𝗮𝗹",
+      "first_start": "Minggu, 15 November 2026 pukul 17.13.17",
+      "last_start": "Rabu, 9 Desember 2026 pukul 11.30.37",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8350722371",
+      "username": "@tarzz02",
+      "name": "tarzz",
+      "first_start": "Senin, 16 November 2026 pukul 10.57.44",
+      "last_start": "Senin, 16 November 2026 pukul 10.57.44",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8838649881",
+      "username": "@FANZFORE",
+      "name": "FANZ",
+      "first_start": "Senin, 16 November 2026 pukul 15.43.08",
+      "last_start": "Senin, 16 November 2026 pukul 15.43.09",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1404827651",
+      "username": "@JOOXRAT",
+      "name": "JooX-Rat",
+      "first_start": "Senin, 16 November 2026 pukul 16.00.06",
+      "last_start": "Senin, 16 November 2026 pukul 16.00.17",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8988746444",
+      "username": "@skomorx",
+      "name": "ㅤ⸸ 𝒙𝒗𝒂𝒏̌𝒆𝒔𝒄𝒕 z4xc 𝑺𝒂𝒏𝒄𝒕𝒖𝒂𝒓𝒚 ん",
+      "first_start": "Senin, 16 November 2026 pukul 17.31.44",
+      "last_start": "Senin, 16 November 2026 pukul 17.31.46",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7404995940",
+      "username": "Tidak ada",
+      "name": "ᯓ 𝐇𝐄𝐑",
+      "first_start": "Senin, 16 November 2026 pukul 19.04.48",
+      "last_start": "Senin, 16 November 2026 pukul 19.04.48",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8336304332",
+      "username": "@Kanzganteng",
+      "name": "今 𝗫𝗜𝗗℻ | kanzz 𓇢𓆸 (⩇⩇:⩇⩇) 𓇢𓆸(REHAT KALAU ADA WAKTU ON)",
+      "first_start": "Senin, 16 November 2026 pukul 20.13.46",
+      "last_start": "Senin, 16 November 2026 pukul 20.13.56",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8712587139",
+      "username": "@pomidor76",
+      "name": "dcr!afo",
+      "first_start": "Selasa, 17 November 2026 pukul 02.07.35",
+      "last_start": "Selasa, 17 November 2026 pukul 02.07.39",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7867671591",
+      "username": "@AshenNorth",
+      "name": "Alyaa sepupu dasha taran",
+      "first_start": "Selasa, 17 November 2026 pukul 06.02.29",
+      "last_start": "Selasa, 17 November 2026 pukul 06.02.30",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8728028212",
+      "username": "@uxkax",
+      "name": "Uxkax",
+      "first_start": "Selasa, 17 November 2026 pukul 08.37.57",
+      "last_start": "Selasa, 17 November 2026 pukul 08.37.57",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7818032565",
+      "username": "Tidak ada",
+      "name": "yubuzovas",
+      "first_start": "Selasa, 17 November 2026 pukul 12.53.26",
+      "last_start": "Selasa, 17 November 2026 pukul 12.53.26",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8796275884",
+      "username": "@Saudi95",
+      "name": ".",
+      "first_start": "Selasa, 17 November 2026 pukul 17.37.54",
+      "last_start": "Selasa, 17 November 2026 pukul 17.38.09",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8722205701",
+      "username": "@dokzz45",
+      "name": "dokzz",
+      "first_start": "Selasa, 17 November 2026 pukul 18.26.51",
+      "last_start": "Selasa, 17 November 2026 pukul 18.26.51",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7836052754",
+      "username": "@CoinDesk_Support509",
+      "name": "Official CoinDesk Support",
+      "first_start": "Rabu, 18 November 2026 pukul 15.08.30",
+      "last_start": "Rabu, 18 November 2026 pukul 15.08.31",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 1794990177878
+    },
+    {
+      "id": "1006680292",
+      "username": "@Ikyy_reals01",
+      "name": "╋ 𝐈𝐤𝐲𝐲 𝐍𝐚𝐤𝐚𝐠𝐚𝐰𝐚 || 𝟗 𝟏 𝟗%",
+      "first_start": "Rabu, 18 November 2026 pukul 18.44.55",
+      "last_start": "Rabu, 18 November 2026 pukul 18.44.56",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9069997090",
+      "username": "Tidak ada",
+      "name": "adel rüya",
+      "first_start": "Rabu, 18 November 2026 pukul 21.53.59",
+      "last_start": "Rabu, 18 November 2026 pukul 21.54.01",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8680576723",
+      "username": "@jeyinnstornk",
+      "name": "anonymous",
+      "first_start": "Rabu, 18 November 2026 pukul 23.49.43",
+      "last_start": "Rabu, 18 November 2026 pukul 23.49.44",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8429081515",
+      "username": "@KING_FURQONZ",
+      "name": "𝐅𝐮𝐫𝐪𝐨𝐧𝐞 ∅∅",
+      "first_start": "Rabu, 18 November 2026 pukul 23.54.39",
+      "last_start": "Rabu, 18 November 2026 pukul 23.54.42",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8926817520",
+      "username": "@Rylzuy",
+      "name": "ㅤ .",
+      "first_start": "Kamis, 19 November 2026 pukul 00.04.29",
+      "last_start": "Kamis, 19 November 2026 pukul 00.04.30",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7555206396",
+      "username": "@Topar_jessy",
+      "name": "〆͎𝐓opع𝖗 Jعʑꪸʑꪸ y⎯꯭͕",
+      "first_start": "Kamis, 19 November 2026 pukul 09.48.25",
+      "last_start": "Kamis, 19 November 2026 pukul 09.48.25",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "2009019298",
+      "username": "Tidak ada",
+      "name": "Felix",
+      "first_start": "Kamis, 19 November 2026 pukul 23.50.48",
+      "last_start": "Kamis, 19 November 2026 pukul 23.50.48",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7976381613",
+      "username": "@lyaaaa_23",
+      "name": "liya",
+      "first_start": "Kamis, 19 November 2026 pukul 23.50.48",
+      "last_start": "Kamis, 19 November 2026 pukul 23.50.48",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5658086840",
+      "username": "@Niganaid",
+      "name": "Promotor",
+      "first_start": "Kamis, 19 November 2026 pukul 23.50.48",
+      "last_start": "Kamis, 19 November 2026 pukul 23.50.48",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9233043169",
+      "username": "Tidak ada",
+      "name": "Ercüment",
+      "first_start": "Kamis, 19 November 2026 pukul 23.50.49",
+      "last_start": "Kamis, 19 November 2026 pukul 23.50.49",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1126992094",
+      "username": "@Nxraaaaaaa",
+      "name": "ilysm ɳxɾαα",
+      "first_start": "Kamis, 19 November 2026 pukul 23.50.50",
+      "last_start": "Jumat, 20 November 2026 pukul 09.58.18",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7533950842",
+      "username": "@maklaudekil",
+      "name": "—@𝐁𝐚𝐲𝐮𝐗𝐲𝐱 ん",
+      "first_start": "Kamis, 19 November 2026 pukul 23.50.50",
+      "last_start": "Kamis, 19 November 2026 pukul 23.50.50",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8707220767",
+      "username": "@Penjahat108",
+      "name": "Y #𝘊𝘢𝘳𝘥𝘦́𝘯𝘢𝘻",
+      "first_start": "Kamis, 19 November 2026 pukul 23.50.51",
+      "last_start": "Kamis, 19 November 2026 pukul 23.50.51",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7111944279",
+      "username": "@yuto_store",
+      "name": "Yuto Store",
+      "first_start": "Kamis, 19 November 2026 pukul 23.50.51",
+      "last_start": "Kamis, 19 November 2026 pukul 23.51.02",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8804078143",
+      "username": "@rarachutee",
+      "name": "の ⓘ𝐑𝐚𝐫𝐚 𝐇𝐮𝐦𝐨𝐫𝐢𝐬 || ( FAST )୭ ˚. ᵎᵎ",
+      "first_start": "Jumat, 20 November 2026 pukul 03.25.16",
+      "last_start": "Jumat, 20 November 2026 pukul 03.26.31",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8843263091",
+      "username": "@rajaartz",
+      "name": "𝒊𝒍𝒚𝒔𝒎 ℜ𝔞𝔧𝔞𝔄𝔯𝔱𝔷",
+      "first_start": "Jumat, 20 November 2026 pukul 04.23.12",
+      "last_start": "Jumat, 20 November 2026 pukul 04.23.12",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8935763803",
+      "username": "@woltnew",
+      "name": "wolt { open nokos }",
+      "first_start": "Jumat, 20 November 2026 pukul 17.45.05",
+      "last_start": "Senin, 14 Desember 2026 pukul 04.05.24",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8436522581",
+      "username": "@DevDemonKing",
+      "name": "今 𝐃𝐞𝐦𝐨𝐧𝐊𝐢𝐧𝐠𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥 ⍭",
+      "first_start": "Sabtu, 21 November 2026 pukul 09.25.04",
+      "last_start": "Sabtu, 21 November 2026 pukul 09.25.04",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1454817064",
+      "username": "@maklowmokad",
+      "name": "Ilysm Yanzx - Expayload #4tos",
+      "first_start": "Sabtu, 21 November 2026 pukul 09.25.08",
+      "last_start": "Sabtu, 21 November 2026 pukul 09.25.08",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8581486280",
+      "username": "@ziyycosmoss",
+      "name": "—͟͞͞𝙓-𝙕𝙄𝙔𝙔",
+      "first_start": "Sabtu, 21 November 2026 pukul 09.25.37",
+      "last_start": "Sabtu, 21 November 2026 pukul 09.25.56",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1009512451",
+      "username": "@nopal41",
+      "name": "ᯓ 𝙉𝙖𝙪𝙛𝙖𝙡 ˣ 𝑴𝒆𝒛𝒛𝒂𝒍𝒖𝒏𝒂 (⩇⩇:⩇⩇)",
+      "first_start": "Sabtu, 21 November 2026 pukul 10.03.50",
+      "last_start": "Sabtu, 21 November 2026 pukul 10.03.50",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8968477008",
+      "username": "@farizstecu",
+      "name": "𝘍𝘢𝘳𝘪𝘻𝘏𝘰𝘭𝘪𝘤 [ 𝐅𝐓𝟐𝟓 ]",
+      "first_start": "Sabtu, 21 November 2026 pukul 11.33.56",
+      "last_start": "Sabtu, 21 November 2026 pukul 11.33.56",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8389860062",
+      "username": "@GwAmaLu",
+      "name": "⏤͟͟͞͞𝐃𝐂𝐌𝐓 || ╋ ꊰ꒐ꊰ ꀘꏂꉔꏂ 〄 𐂡",
+      "first_start": "Sabtu, 21 November 2026 pukul 11.56.37",
+      "last_start": "Sabtu, 21 November 2026 pukul 11.56.37",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1325618223",
+      "username": "@wahyuxfluxou",
+      "name": "⏤͟͟͞͞𝐃𝐂𝐌𝐓 || YUU17-",
+      "first_start": "Sabtu, 21 November 2026 pukul 11.56.40",
+      "last_start": "Selasa, 24 November 2026 pukul 21.00.34",
+      "total_start": 6,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7940369797",
+      "username": "@LyaawV",
+      "name": "Ly || open sewa bot create app prem",
+      "first_start": "Sabtu, 21 November 2026 pukul 12.41.57",
+      "last_start": "Sabtu, 21 November 2026 pukul 12.41.58",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1484818687",
+      "username": "@AnggaAnarki2",
+      "name": "𝐀𝐍𝐆𝐆𝐀𝐍𝐄",
+      "first_start": "Sabtu, 21 November 2026 pukul 16.51.21",
+      "last_start": "Sabtu, 21 November 2026 pukul 16.51.21",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8838790475",
+      "username": "@aryanewera",
+      "name": "ɑʀⲩɑ ⲙ૦ᑯ૯ ᑲɑςκ",
+      "first_start": "Sabtu, 21 November 2026 pukul 17.07.07",
+      "last_start": "Minggu, 22 November 2026 pukul 17.07.19",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8896921864",
+      "username": "@Iwak_tempek12",
+      "name": "ZYNX #4Tos#SHOW777",
+      "first_start": "Sabtu, 21 November 2026 pukul 18.45.47",
+      "last_start": "Sabtu, 21 November 2026 pukul 18.45.48",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8563159273",
+      "username": "@johnop12",
+      "name": "Kasy",
+      "first_start": "Sabtu, 21 November 2026 pukul 22.04.04",
+      "last_start": "Sabtu, 21 November 2026 pukul 22.04.05",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8351296884",
+      "username": "@whoisvelix1",
+      "name": "⏤͟͟͞͞𝐃𝐂𝐌𝐓 || 𝙑𝙀𝙇𝙄𝙓 🅇",
+      "first_start": "Minggu, 22 November 2026 pukul 09.12.50",
+      "last_start": "Minggu, 22 November 2026 pukul 09.12.50",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1332306857",
+      "username": "@OnePiis",
+      "name": "ㅤ ─ 𝒪𝓷𝓮 𝒫𝒾𝒾𝓼 . ݁˖ㅤ",
+      "first_start": "Minggu, 22 November 2026 pukul 09.13.02",
+      "last_start": "Minggu, 22 November 2026 pukul 09.13.03",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8357551410",
+      "username": "@canx_real",
+      "name": "𝘾𝘼𝙉𝙓 𝘿' 𝙇𝙪𝙘𝙖̀𓇢𓆸",
+      "first_start": "Minggu, 22 November 2026 pukul 11.44.06",
+      "last_start": "Minggu, 22 November 2026 pukul 11.44.06",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8954560283",
+      "username": "@raxztzy969",
+      "name": "bintzy<",
+      "first_start": "Minggu, 22 November 2026 pukul 11.50.01",
+      "last_start": "Minggu, 22 November 2026 pukul 11.50.02",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8793621751",
+      "username": "@XenVexz",
+      "name": "ᯓ𝗫𝗲𝗻𝗩𝗲𝘅¡!🕸️",
+      "first_start": "Minggu, 22 November 2026 pukul 17.06.29",
+      "last_start": "Rabu, 16 Desember 2026 pukul 11.33.45",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1252686267",
+      "username": "@zhaherofficial",
+      "name": "/zar'🎖",
+      "first_start": "Minggu, 22 November 2026 pukul 17.07.46",
+      "last_start": "Minggu, 22 November 2026 pukul 17.08.27",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1166185092",
+      "username": "@asepptoyotaa",
+      "name": "aseppong.",
+      "first_start": "Minggu, 22 November 2026 pukul 17.08.04",
+      "last_start": "Minggu, 22 November 2026 pukul 17.08.04",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8923888083",
+      "username": "@saa_mbutt123",
+      "name": "ssa",
+      "first_start": "Minggu, 22 November 2026 pukul 18.36.19",
+      "last_start": "Minggu, 22 November 2026 pukul 18.36.19",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6025563042",
+      "username": "@asistenasu",
+      "name": "⏤͞𝐕𝐓𝐗 | 𝐏𝐄𝐌𝐁𝐄𝐋𝐀 𝐊𝐄𝐁𝐄𝐍𝐀𝐑𝐀𝐍",
+      "first_start": "Minggu, 22 November 2026 pukul 19.35.19",
+      "last_start": "Minggu, 22 November 2026 pukul 19.35.19",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8548325833",
+      "username": "@minzstur",
+      "name": "MINZ STR",
+      "first_start": "Minggu, 22 November 2026 pukul 21.05.56",
+      "last_start": "Minggu, 22 November 2026 pukul 21.05.56",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8129334904",
+      "username": "@foxyfoxs",
+      "name": "ᛝ 𝑵 𝑰 𝑪 𝑲 𝒀 'ᴹ⃥ᵀᴸ",
+      "first_start": "Minggu, 22 November 2026 pukul 21.46.58",
+      "last_start": "Minggu, 22 November 2026 pukul 21.46.59",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8944083048",
+      "username": "@Dhoxz371",
+      "name": "ᴰᴴᴼˣᶻ-7-𝙍𝙓𝙎𝙏𝘼𝙍",
+      "first_start": "Minggu, 22 November 2026 pukul 22.36.04",
+      "last_start": "Minggu, 22 November 2026 pukul 22.36.04",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7527413926",
+      "username": "@BungaStore2",
+      "name": "BUNGA STORE",
+      "first_start": "Minggu, 22 November 2026 pukul 23.24.59",
+      "last_start": "Minggu, 22 November 2026 pukul 23.24.59",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8603155929",
+      "username": "@fikiri00",
+      "name": "⚡FIKIRI 𝗫 𝗦𝗧𝗢𝗥𝗘 [OPEN FOTO LIVE]",
+      "first_start": "Senin, 23 November 2026 pukul 00.47.15",
+      "last_start": "Senin, 23 November 2026 pukul 00.47.16",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8871743933",
+      "username": "Tidak ada",
+      "name": "DARK DEVIL KING",
+      "first_start": "Senin, 23 November 2026 pukul 05.30.16",
+      "last_start": "Senin, 23 November 2026 pukul 05.30.18",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "2136074474",
+      "username": "@clickyattim",
+      "name": "𝐘𝐚𝐧𝐳𝐲 #𝐗𝐲𝐳 🫆",
+      "first_start": "Senin, 23 November 2026 pukul 06.34.23",
+      "last_start": "Selasa, 24 November 2026 pukul 18.39.22",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9226745774",
+      "username": "Tidak ada",
+      "name": "KANG KOPKEN RATE 1-3K",
+      "first_start": "Senin, 23 November 2026 pukul 11.17.50",
+      "last_start": "Senin, 23 November 2026 pukul 11.17.50",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8644257258",
+      "username": "@zallsixseven",
+      "name": "𝘇͜𝙖𝙡𝙡",
+      "first_start": "Senin, 23 November 2026 pukul 13.28.45",
+      "last_start": "Senin, 23 November 2026 pukul 13.28.46",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8619456550",
+      "username": "Tidak ada",
+      "name": "QexoN",
+      "first_start": "Senin, 23 November 2026 pukul 14.05.38",
+      "last_start": "Senin, 23 November 2026 pukul 14.05.50",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8974140109",
+      "username": "@MATDEATHX14",
+      "name": "꧁༒ AHМAT VØID 亗",
+      "first_start": "Senin, 23 November 2026 pukul 15.48.05",
+      "last_start": "Senin, 23 November 2026 pukul 15.48.05",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5934851977",
+      "username": "@RizStoreCSE",
+      "name": "𝐏𝐞𝐥𝐞𝐧𝐠𝐞𝐫 lu👽😹🗿",
+      "first_start": "Senin, 23 November 2026 pukul 15.50.43",
+      "last_start": "Senin, 23 November 2026 pukul 15.50.43",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9278999604",
+      "username": "@Rinmauuduit",
+      "name": "Rin",
+      "first_start": "Senin, 23 November 2026 pukul 16.10.59",
+      "last_start": "Senin, 23 November 2026 pukul 16.10.59",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8498057286",
+      "username": "@yikfanngaming",
+      "name": "YikFann Gaming Store",
+      "first_start": "Senin, 23 November 2026 pukul 16.33.12",
+      "last_start": "Senin, 23 November 2026 pukul 18.27.27",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1182783054",
+      "username": "@SionzX7",
+      "name": "𝗜𝗹𝘆𝘀𝗺 𝘅𝗶𝗼𝗻𝗻 #愛",
+      "first_start": "Senin, 23 November 2026 pukul 17.46.56",
+      "last_start": "Senin, 23 November 2026 pukul 17.46.57",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1799430018",
+      "username": "@Vinzxxxs123",
+      "name": "Kepin 𝙳`𝙽𝟷𝙺𝙰",
+      "first_start": "Senin, 23 November 2026 pukul 18.57.38",
+      "last_start": "Senin, 23 November 2026 pukul 18.57.38",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8219929978",
+      "username": "@sceryban",
+      "name": "𝖪, – 𝗏𝗓𝗒𝗋𝗈́„",
+      "first_start": "Senin, 23 November 2026 pukul 18.58.31",
+      "last_start": "Senin, 23 November 2026 pukul 18.58.31",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8889901777",
+      "username": "@firzxnibray",
+      "name": "𝙏𝙝𝙞𝙨 𝙞𝙨 #𝐅𝐈𝐑𝐙𝐗𝐱",
+      "first_start": "Senin, 23 November 2026 pukul 23.14.38",
+      "last_start": "Senin, 23 November 2026 pukul 23.14.38",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8710041913",
+      "username": "@bzqoka",
+      "name": "AKUN 1",
+      "first_start": "Selasa, 24 November 2026 pukul 00.39.33",
+      "last_start": "Selasa, 24 November 2026 pukul 00.39.33",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8880346012",
+      "username": "@pitbljrbug",
+      "name": "PitTzzy • 𝑴𝒆𝒛𝒛𝒂𝒍𝒖𝒏𝒂",
+      "first_start": "Selasa, 24 November 2026 pukul 06.39.50",
+      "last_start": "Selasa, 24 November 2026 pukul 06.39.51",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8189905681",
+      "username": "@wellwellllllll",
+      "name": "𝒂𝓂𝓂 | 𝓢𝓽ℴ𝓻ℯ",
+      "first_start": "Selasa, 24 November 2026 pukul 09.59.18",
+      "last_start": "Selasa, 24 November 2026 pukul 09.59.19",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8538709636",
+      "username": "@evilbacks",
+      "name": "⏤͟͟͞͞𝐃𝐂𝐌𝐓 || —𝗘𝘃𝗶𝗹᭄᭡ (OPEN BUILD/ROMBAK)",
+      "first_start": "Selasa, 24 November 2026 pukul 09.59.26",
+      "last_start": "Jumat, 4 Desember 2026 pukul 13.13.45",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1888559016",
+      "username": "@WhoGabriellll",
+      "name": "-𝙄𝙡𝙮𝙨𝙢𝙂𝙖𝙗𝙧𝙞𝙚𝙡𝙡𝙡 愛",
+      "first_start": "Selasa, 24 November 2026 pukul 10.41.34",
+      "last_start": "Selasa, 24 November 2026 pukul 10.41.35",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "272653189",
+      "username": "@ZammOnly",
+      "name": "𝗭 𝗔 𝗠 𝗠 💥",
+      "first_start": "Selasa, 24 November 2026 pukul 10.42.16",
+      "last_start": "Selasa, 24 November 2026 pukul 10.42.16",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8988190332",
+      "username": "@Shahzadabaloch1",
+      "name": "Shahbaz Baloch",
+      "first_start": "Selasa, 24 November 2026 pukul 11.56.47",
+      "last_start": "Minggu, 29 November 2026 pukul 03.16.22",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9108086840",
+      "username": "@Mklocntik",
+      "name": "Lucky",
+      "first_start": "Selasa, 24 November 2026 pukul 12.35.43",
+      "last_start": "Selasa, 24 November 2026 pukul 12.35.44",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7365934531",
+      "username": "@HIROXMARKET",
+      "name": "Nova",
+      "first_start": "Selasa, 24 November 2026 pukul 12.59.31",
+      "last_start": "Selasa, 24 November 2026 pukul 12.59.32",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5769724655",
+      "username": "@tavintr",
+      "name": "tavin",
+      "first_start": "Selasa, 24 November 2026 pukul 13.48.52",
+      "last_start": "Selasa, 24 November 2026 pukul 13.48.52",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5947276649",
+      "username": "@Dikzzzcunkx",
+      "name": "DIKZX CUNG",
+      "first_start": "Selasa, 24 November 2026 pukul 14.22.36",
+      "last_start": "Selasa, 24 November 2026 pukul 14.22.36",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1725730541",
+      "username": "@YanzxxBuzet",
+      "name": "𝑌𝑎͠𝑛𝑧𝑥𝑥 𝑃𝑟𝑖𝑚𝑒⚚",
+      "first_start": "Selasa, 24 November 2026 pukul 16.12.16",
+      "last_start": "Rabu, 9 Desember 2026 pukul 21.18.42",
+      "total_start": 8,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1550622496",
+      "username": "@DikzBadak1",
+      "name": "ん 𝘼𝙗𝙤𝙪𝙩 𝘿𝙞𝙠𝙯𝙯 〢α𝐦‌𝐨‌𝗿ყყ#77 </>",
+      "first_start": "Selasa, 24 November 2026 pukul 16.15.51",
+      "last_start": "Selasa, 24 November 2026 pukul 16.15.56",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9029900684",
+      "username": "@lucifervga",
+      "name": "Trehza Mendoza",
+      "first_start": "Selasa, 24 November 2026 pukul 17.25.42",
+      "last_start": "Selasa, 24 November 2026 pukul 17.25.43",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8304430730",
+      "username": "@vinzz4uP",
+      "name": "​V ɪ ɴ ᴢ ᴢ / 𝖁𝖎𝖓𝖟𝖟✧ 🦠",
+      "first_start": "Selasa, 24 November 2026 pukul 17.51.05",
+      "last_start": "Selasa, 24 November 2026 pukul 17.51.05",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "578666878",
+      "username": "@yatimxxx",
+      "name": "FERXZ JOKI ELITE",
+      "first_start": "Selasa, 24 November 2026 pukul 18.42.26",
+      "last_start": "Selasa, 24 November 2026 pukul 18.42.35",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9127622263",
+      "username": "Tidak ada",
+      "name": "Ибраһим",
+      "first_start": "Selasa, 24 November 2026 pukul 22.11.42",
+      "last_start": "Selasa, 24 November 2026 pukul 22.11.42",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8089397398",
+      "username": "@staty228",
+      "name": "Чел",
+      "first_start": "Selasa, 24 November 2026 pukul 23.11.14",
+      "last_start": "Selasa, 24 November 2026 pukul 23.11.14",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8593560229",
+      "username": "@tannn011",
+      "name": "⏤‌‌‌‌𝐗𝟏𝐍 || TANNNNNN",
+      "first_start": "Rabu, 25 November 2026 pukul 10.11.10",
+      "last_start": "Rabu, 25 November 2026 pukul 10.11.10",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8063194932",
+      "username": "@elzz07",
+      "name": "‡𝚅𝟒𝙻𝚅𝙴𝚁𝙳𝙴 </> Elzz",
+      "first_start": "Rabu, 25 November 2026 pukul 11.32.35",
+      "last_start": "Rabu, 25 November 2026 pukul 20.09.07",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1958904216",
+      "username": "@ZlissNewEra",
+      "name": "ঔৣ✞Z£i$$ N€₩✞ঔৣ",
+      "first_start": "Rabu, 25 November 2026 pukul 11.50.43",
+      "last_start": "Rabu, 25 November 2026 pukul 11.50.43",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6814404804",
+      "username": "@nurrayaa",
+      "name": "ayaa || jual apk Prem, sewa bot, jasher",
+      "first_start": "Rabu, 25 November 2026 pukul 11.54.18",
+      "last_start": "Rabu, 25 November 2026 pukul 11.54.22",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6693613389",
+      "username": "@HenNex8",
+      "name": "Hen",
+      "first_start": "Rabu, 25 November 2026 pukul 15.40.48",
+      "last_start": "Rabu, 25 November 2026 pukul 15.40.48",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8557358568",
+      "username": "@hanzpunyaasaa",
+      "name": "нαηz_ᎯᏕᎯᎯ",
+      "first_start": "Rabu, 25 November 2026 pukul 15.42.42",
+      "last_start": "Rabu, 25 November 2026 pukul 15.42.43",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8448837071",
+      "username": "@f4an1",
+      "name": "𝒊𝒍𝒚𝒔𝒎 𝒇𝟒𝒂𝒏 𝑯𝒚𝒖𝒏 ⸸ 인천 [ʟɪᴍᴘᴇʀ] ￶ ￶",
+      "first_start": "Rabu, 25 November 2026 pukul 15.50.30",
+      "last_start": "Rabu, 25 November 2026 pukul 15.50.31",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "3176177",
+      "username": "@hcapibara",
+      "name": "seann mujaer. anti cigar emoji",
+      "first_start": "Rabu, 25 November 2026 pukul 19.43.26",
+      "last_start": "Rabu, 25 November 2026 pukul 19.43.27",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8824744532",
+      "username": "@VinzOfficialReal",
+      "name": "VINZ OFFICIAL",
+      "first_start": "Rabu, 25 November 2026 pukul 19.43.30",
+      "last_start": "Rabu, 25 November 2026 pukul 19.43.32",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8739638907",
+      "username": "@Dormoonxxx",
+      "name": "𝘿𝙤𝙧𝙢𝙤𝙤𝙣𝙭𝙭 #4Tos",
+      "first_start": "Rabu, 25 November 2026 pukul 19.43.59",
+      "last_start": "Rabu, 25 November 2026 pukul 19.44.02",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1404380948",
+      "username": "@bakwann2",
+      "name": "bakwan #exp 𝐀𝐭𝐝𝐁❂𝐘𝐒",
+      "first_start": "Rabu, 25 November 2026 pukul 19.44.36",
+      "last_start": "Rabu, 25 November 2026 pukul 19.44.37",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1650205773",
+      "username": "@ImFANXX",
+      "name": "𓆩 𝐅̶𝐀̶𝐍̶𝐗̶𝐗̶ 𝐄̶𝐌̶𝐏̶𝐈̶𝐑̶𝐄̶ 𓆪",
+      "first_start": "Rabu, 25 November 2026 pukul 19.45.39",
+      "last_start": "Rabu, 25 November 2026 pukul 19.45.40",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1962901428",
+      "username": "@lippsss19",
+      "name": "ᯓ 𝐋𝐈𝐏𝐒 [𝐁𝐀𝐂𝐊]",
+      "first_start": "Rabu, 25 November 2026 pukul 19.46.33",
+      "last_start": "Rabu, 25 November 2026 pukul 19.46.33",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7257448216",
+      "username": "@Cezz3y",
+      "name": "</C322y>",
+      "first_start": "Rabu, 25 November 2026 pukul 19.47.22",
+      "last_start": "Rabu, 25 November 2026 pukul 19.47.30",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1651444137",
+      "username": "Tidak ada",
+      "name": "pael",
+      "first_start": "Rabu, 25 November 2026 pukul 19.47.51",
+      "last_start": "Rabu, 25 November 2026 pukul 19.48.08",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8702599730",
+      "username": "@zarreal1",
+      "name": "⏤͟͟͞͞𝐗𝟖𝟗 𝙕𝘼𝙍𝙍〢α𝐦̰𝐨̰𝗿ყყ#77 [pengen rehat]",
+      "first_start": "Rabu, 25 November 2026 pukul 19.48.48",
+      "last_start": "Rabu, 25 November 2026 pukul 19.48.53",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9220339482",
+      "username": "@justnoxx1",
+      "name": "𝙉𝙊𝙓𝙓 々〢α𝐦̰𝐨̰𝗿ყყ#77",
+      "first_start": "Rabu, 25 November 2026 pukul 19.51.40",
+      "last_start": "Rabu, 25 November 2026 pukul 19.51.41",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6902037209",
+      "username": "@azkaastore",
+      "name": "⏤͟͟͞͞𝗔𝗭𝗞𝗔 𝗢𝗙𝗙𝗜𝗖𝗜𝗔𝗟¹",
+      "first_start": "Rabu, 25 November 2026 pukul 19.54.27",
+      "last_start": "Rabu, 25 November 2026 pukul 19.54.27",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8231254037",
+      "username": "@Graciebiniacu",
+      "name": "⏤͟͟͞͞格雷西✞(⩇⩇:⩇⩇)",
+      "first_start": "Rabu, 25 November 2026 pukul 19.54.32",
+      "last_start": "Rabu, 25 November 2026 pukul 19.54.32",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6023583378",
+      "username": "@ceoabil",
+      "name": "† 𝑨𝑩𝑰𝑳 𝑨𝑪𝑪 [UTAMA]",
+      "first_start": "Rabu, 25 November 2026 pukul 19.57.30",
+      "last_start": "Rabu, 25 November 2026 pukul 19.57.30",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5652805495",
+      "username": "@acrspx",
+      "name": "rasyaaxx • 𝑪𝒓𝒂𝒛𝒚𝑹𝒊𝒄𝒉",
+      "first_start": "Rabu, 25 November 2026 pukul 19.58.02",
+      "last_start": "Rabu, 25 November 2026 pukul 19.58.02",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8498852534",
+      "username": "@juandaav2009",
+      "name": "kenn store",
+      "first_start": "Rabu, 25 November 2026 pukul 19.59.18",
+      "last_start": "Rabu, 25 November 2026 pukul 19.59.20",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6421736547",
+      "username": "@MalzFt1",
+      "name": "𝑴𝒂𝒍𝒛",
+      "first_start": "Rabu, 25 November 2026 pukul 20.00.04",
+      "last_start": "Rabu, 25 November 2026 pukul 20.00.05",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8532967649",
+      "username": "Tidak ada",
+      "name": "⏤͟͟͞͞𝐗𝟖𝟗 Nichol [ jual nih akun ]",
+      "first_start": "Rabu, 25 November 2026 pukul 20.01.12",
+      "last_start": "Rabu, 25 November 2026 pukul 20.01.19",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8524777510",
+      "username": "@Patzz12",
+      "name": "𝙿𝙰𝚃𝚉𝚈 | 𝙸𝙼 𝙱𝙰𝙲𝙺",
+      "first_start": "Rabu, 25 November 2026 pukul 20.01.49",
+      "last_start": "Rabu, 25 November 2026 pukul 20.02.20",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8716264216",
+      "username": "@Sizyyoii",
+      "name": "Zyy",
+      "first_start": "Rabu, 25 November 2026 pukul 20.09.43",
+      "last_start": "Rabu, 25 November 2026 pukul 20.09.43",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7550341926",
+      "username": "@YanzzZXD",
+      "name": "⏤͟͟͞͞ 𝐑𝐕𝐍𝐓 || 𝐘𝐚𝐧𝐳𝐗𝐩𝐥𝐨𝐢𝐭 ˗ˋˏ♡ˎˊ˗ 〢α𝐦̰𝐨̰𝗿ყყ#77",
+      "first_start": "Rabu, 25 November 2026 pukul 20.10.23",
+      "last_start": "Rabu, 25 November 2026 pukul 20.10.27",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8637187810",
+      "username": "@Tanztamvan1",
+      "name": "Tanztamvan",
+      "first_start": "Rabu, 25 November 2026 pukul 20.11.08",
+      "last_start": "Rabu, 25 November 2026 pukul 20.11.09",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8441024585",
+      "username": "@rgfctd",
+      "name": "⏤͟͟͞͞𝐗 REYZ ⏤",
+      "first_start": "Rabu, 25 November 2026 pukul 20.31.18",
+      "last_start": "Rabu, 25 November 2026 pukul 20.31.19",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1007189444",
+      "username": "@RyuuNakagawa",
+      "name": "￴￴￴￴￴￴￴ ￴￴￴ ￴ ￴￴￴ ￴￴￴￴ ￴ ￴￴￴ ￴ ￴ ￴ ╋ - 𝐑𝐲𝐮𝐮 𝐍𝐚𝐤𝐚𝐠𝐚𝐰𝐚 || 𝐅𝐨𝐫𝐞𝐬𝐜𝐭",
+      "first_start": "Rabu, 25 November 2026 pukul 20.34.10",
+      "last_start": "Rabu, 9 Desember 2026 pukul 05.57.31",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "2032307928",
+      "username": "@LangtianPrint",
+      "name": "𝑳𝒂𝒏𝒈𝒕𝒊𝒂𝒏𝒙𝒁𝒙 ん.",
+      "first_start": "Rabu, 25 November 2026 pukul 20.34.46",
+      "last_start": "Rabu, 25 November 2026 pukul 20.34.53",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8824560298",
+      "username": "@Official_support_GroupIb9902",
+      "name": "Support Group -IB",
+      "first_start": "Rabu, 25 November 2026 pukul 20.36.24",
+      "last_start": "Rabu, 25 November 2026 pukul 20.36.24",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6988523309",
+      "username": "@Synax_02",
+      "name": "⸸ 𝐅𝐨𝐫𝐭𝐮𝐧𝐭 | Synax",
+      "first_start": "Rabu, 25 November 2026 pukul 20.43.47",
+      "last_start": "Rabu, 25 November 2026 pukul 20.43.48",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8125279673",
+      "username": "@FyaAj",
+      "name": "𝐅‌‌𝐲‌‌‌𝐚 || freelance SEWA WA? PV ME RATE PERCHAT 1K",
+      "first_start": "Rabu, 25 November 2026 pukul 20.43.58",
+      "last_start": "Rabu, 25 November 2026 pukul 20.43.59",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8325452436",
+      "username": "@cucugedepunyaom",
+      "name": "ilysm𝙎𝙚𝙥𝙥 #7𝙆Á𝙕 #4Tos",
+      "first_start": "Rabu, 25 November 2026 pukul 21.30.41",
+      "last_start": "Rabu, 25 November 2026 pukul 21.30.41",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7826129827",
+      "username": "@Maklohdngo",
+      "name": "⏤͟͟͞͞𝘪𝘭𝘺𝘴𝘮-𝘙𝘦𝘯 𝘚𝘸𝘪𝘯𝘬",
+      "first_start": "Rabu, 25 November 2026 pukul 21.57.27",
+      "last_start": "Rabu, 25 November 2026 pukul 21.57.27",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8514372835",
+      "username": "@reyaza05",
+      "name": "𝐗𝐄𝐑 | 𝐑𝐄𝐘",
+      "first_start": "Rabu, 25 November 2026 pukul 23.07.57",
+      "last_start": "Jumat, 4 Desember 2026 pukul 12.32.03",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5392865590",
+      "username": "@Fanxis_Store",
+      "name": "Fanxis dev ChisatoX #ᴅᴏᴍɪɴᴀᴛᴏʀ𝟿𝟿",
+      "first_start": "Rabu, 25 November 2026 pukul 23.11.08",
+      "last_start": "Rabu, 2 Desember 2026 pukul 19.18.38",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5016773975",
+      "username": "@gwehkink",
+      "name": "╋ 𝗞𝙞𝗮𝗮 </> #4Tos",
+      "first_start": "Rabu, 25 November 2026 pukul 23.11.57",
+      "last_start": "Rabu, 25 November 2026 pukul 23.11.57",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8629640812",
+      "username": "@memekbapakluwhpecah",
+      "name": "𝗫𝗩 - 𝘃𝗲𝗹𝗹'𝘀𝗲𝗻𝘀𝗲𝗶!💋",
+      "first_start": "Rabu, 25 November 2026 pukul 23.15.02",
+      "last_start": "Rabu, 25 November 2026 pukul 23.15.02",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5709356454",
+      "username": "@FELICEITE",
+      "name": "Pangeran Pertama, FELICE",
+      "first_start": "Rabu, 25 November 2026 pukul 23.25.24",
+      "last_start": "Rabu, 25 November 2026 pukul 23.25.25",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6343120149",
+      "username": "Tidak ada",
+      "name": "stryo 𝟔𝟔𝟔?(OFF)",
+      "first_start": "Rabu, 25 November 2026 pukul 23.51.11",
+      "last_start": "Rabu, 25 November 2026 pukul 23.51.11",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1910681123",
+      "username": "@hanzxoffc02",
+      "name": "𝕱𝖆𝖗𝖍𝖆𝖓 𝖐𝖎𝖉𝖘𝖘𝖘𝖘 𝟎𝟐 🚀",
+      "first_start": "Rabu, 25 November 2026 pukul 23.53.37",
+      "last_start": "Rabu, 25 November 2026 pukul 23.53.37",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7616060757",
+      "username": "@izxflow",
+      "name": "Loww 67",
+      "first_start": "Kamis, 26 November 2026 pukul 00.21.40",
+      "last_start": "Kamis, 26 November 2026 pukul 00.21.40",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8956755328",
+      "username": "@Kuzee09",
+      "name": "Ҝㄩ乙乇乇 ╋ 𝐍𝐚𝐤𝐚𝐠𝐚𝐰𝐚",
+      "first_start": "Kamis, 26 November 2026 pukul 04.29.53",
+      "last_start": "Kamis, 26 November 2026 pukul 04.29.54",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8952113633",
+      "username": "@Yogazz2",
+      "name": "Yogazz ( open ubot fotolive, apk bug )",
+      "first_start": "Kamis, 26 November 2026 pukul 05.13.26",
+      "last_start": "Kamis, 26 November 2026 pukul 05.13.26",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1655854207",
+      "username": "@Falazsa",
+      "name": "Falaz",
+      "first_start": "Kamis, 26 November 2026 pukul 05.19.23",
+      "last_start": "Kamis, 26 November 2026 pukul 05.19.23",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7792534444",
+      "username": "@zlvsmakloee",
+      "name": "z p g rp NSYNC n2jt",
+      "first_start": "Kamis, 26 November 2026 pukul 06.28.43",
+      "last_start": "Kamis, 26 November 2026 pukul 06.28.43",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1489724081",
+      "username": "@Sanzsuibb",
+      "name": "⏤͟͟͞͞𝐃𝐂𝐌𝐓 ||𝙎𝙖𝙣𝙯𝙯𝙯#źaveroん [REHAT]",
+      "first_start": "Kamis, 26 November 2026 pukul 07.46.02",
+      "last_start": "Kamis, 26 November 2026 pukul 07.46.02",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6377553332",
+      "username": "@Naguraa",
+      "name": "Naa",
+      "first_start": "Kamis, 26 November 2026 pukul 10.17.32",
+      "last_start": "Kamis, 26 November 2026 pukul 10.17.32",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8773638151",
+      "username": "@falz_eko",
+      "name": "Falz",
+      "first_start": "Kamis, 26 November 2026 pukul 13.12.58",
+      "last_start": "Kamis, 26 November 2026 pukul 13.12.58",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8030763960",
+      "username": "@villainizaki",
+      "name": "𝖛𝖎𝖑𝖑𝖆𝖎𝖓 𝖎𝖟𝖆𝖐𝖎",
+      "first_start": "Kamis, 26 November 2026 pukul 14.19.40",
+      "last_start": "Selasa, 1 Desember 2026 pukul 00.11.45",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1689958784",
+      "username": "@foctvx",
+      "name": "Queen Seon",
+      "first_start": "Kamis, 26 November 2026 pukul 14.24.04",
+      "last_start": "Kamis, 26 November 2026 pukul 14.24.05",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8701999865",
+      "username": "@maklutuhanj",
+      "name": "Jarz Nih Deck",
+      "first_start": "Kamis, 26 November 2026 pukul 15.23.59",
+      "last_start": "Kamis, 26 November 2026 pukul 15.24.00",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7210651964",
+      "username": "@rhmat1928",
+      "name": "𝘽𝙊𝙔 #ᴅᴏᴍɪɴᴀᴛᴏʀ𝟿𝟿",
+      "first_start": "Kamis, 26 November 2026 pukul 17.06.50",
+      "last_start": "Jumat, 18 Desember 2026 pukul 14.03.33",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6772882691",
+      "username": "@XY_Surrr",
+      "name": "—͟͟͞͞White⁴⁰⁴ - 𝙎𝙐𝙍𝙍 𝙊𝙛𝙛𝙞𝙘𝙞𝙖𝙡.𝙄𝘿 _- [ OPEN VPS MURTAG ]",
+      "first_start": "Kamis, 26 November 2026 pukul 17.08.03",
+      "last_start": "Kamis, 26 November 2026 pukul 17.08.05",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8760104075",
+      "username": "@Yansofficial",
+      "name": "𝗬𝗮𝗻𝘀 𝗼𝗳𝗳𝗶𝗰𝗶𝗮𝗹",
+      "first_start": "Kamis, 26 November 2026 pukul 18.11.48",
+      "last_start": "Kamis, 26 November 2026 pukul 18.11.48",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8966292886",
+      "username": "@SakataLonely",
+      "name": "𝐒𝐚𝐤𝐚𝐭𝐚",
+      "first_start": "Kamis, 26 November 2026 pukul 18.27.32",
+      "last_start": "Selasa, 8 Desember 2026 pukul 22.43.59",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6105045272",
+      "username": "@zamzzReals05",
+      "name": "ᯓ𝗞𝗶𝗻𝗴𝗭𝗮𝗺𝘇𝘇 || #𝘊𝘢𝘳𝘥𝘦́𝘯𝘢𝘻 - #𝟒𝐓𝐨𝐬",
+      "first_start": "Kamis, 26 November 2026 pukul 19.16.18",
+      "last_start": "Kamis, 26 November 2026 pukul 19.16.18",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "2067418258",
+      "username": "Tidak ada",
+      "name": "ᯓ 𝐇𝐄𝐑",
+      "first_start": "Kamis, 26 November 2026 pukul 22.25.52",
+      "last_start": "Kamis, 26 November 2026 pukul 22.25.52",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8765533710",
+      "username": "@felixhandsome67",
+      "name": "𝙁𝙚𝙡𝙞𝙭",
+      "first_start": "Kamis, 26 November 2026 pukul 22.53.20",
+      "last_start": "Kamis, 26 November 2026 pukul 22.53.21",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8927803930",
+      "username": "@ranggazofc",
+      "name": "ᯓ𝐊𝐋𝐳𝐘𝐒 𝐑𝐀𝐍𝐆𝐆𝐀𝐙 𝐎𝐅𝐗-𝙓𝘿",
+      "first_start": "Kamis, 26 November 2026 pukul 22.58.11",
+      "last_start": "Kamis, 26 November 2026 pukul 22.58.11",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8748975044",
+      "username": "@dikokn",
+      "name": "dkkok",
+      "first_start": "Jumat, 27 November 2026 pukul 10.55.44",
+      "last_start": "Jumat, 27 November 2026 pukul 10.55.44",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9280237786",
+      "username": "Tidak ada",
+      "name": "Elo",
+      "first_start": "Jumat, 27 November 2026 pukul 12.08.57",
+      "last_start": "Jumat, 27 November 2026 pukul 12.08.57",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1135575995",
+      "username": "@hafz_TG",
+      "name": "𝗛𝗼𝘅𝘁𝗲𝗻𝗛𝗮𝗳𝘇 TG",
+      "first_start": "Jumat, 27 November 2026 pukul 12.48.19",
+      "last_start": "Jumat, 27 November 2026 pukul 12.48.19",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7850699360",
+      "username": "@cipenk47",
+      "name": "𝘊𝘩𝘪𝘤𝘴𝘸𝘢𝘺",
+      "first_start": "Jumat, 27 November 2026 pukul 15.26.57",
+      "last_start": "Jumat, 27 November 2026 pukul 15.26.58",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7840094840",
+      "username": "@maulzV1",
+      "name": "𝙏𝘼𝙆𝙄𝙎𝙃𝙄 𝙈𝙇𝙕 - (𝙑1) - ꪑꪖꪊꪶɀ",
+      "first_start": "Jumat, 27 November 2026 pukul 16.54.18",
+      "last_start": "Jumat, 27 November 2026 pukul 16.54.18",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8182188116",
+      "username": "@wellwellap",
+      "name": "sv hiz deh",
+      "first_start": "Jumat, 27 November 2026 pukul 17.33.12",
+      "last_start": "Jumat, 27 November 2026 pukul 17.33.12",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7475675577",
+      "username": "@THEdark8928",
+      "name": "THE VILLIAN",
+      "first_start": "Jumat, 27 November 2026 pukul 17.56.34",
+      "last_start": "Jumat, 27 November 2026 pukul 19.40.01",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7773296356",
+      "username": "@itsroyyoru",
+      "name": "t.me/itsroyyoru",
+      "first_start": "Jumat, 27 November 2026 pukul 19.04.20",
+      "last_start": "Selasa, 8 Desember 2026 pukul 23.07.55",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7805723574",
+      "username": "@apala8823",
+      "name": "apalahop",
+      "first_start": "Jumat, 27 November 2026 pukul 19.04.51",
+      "last_start": "Selasa, 8 Desember 2026 pukul 15.27.06",
+      "total_start": 4,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8473905425",
+      "username": "Tidak ada",
+      "name": "𝙞𝙡𝙮𝙨𝙢𝘼𝙯𝙢𝙮𝙯𝙄𝙨𝙃𝙚𝙧𝙚",
+      "first_start": "Jumat, 27 November 2026 pukul 19.32.12",
+      "last_start": "Jumat, 27 November 2026 pukul 19.32.13",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7536940530",
+      "username": "@dwardlane",
+      "name": "take a chance with me",
+      "first_start": "Jumat, 27 November 2026 pukul 20.20.12",
+      "last_start": "Jumat, 27 November 2026 pukul 20.20.12",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9167272061",
+      "username": "@LUMZKE2",
+      "name": "Lumz 〢α𝐦̰𝐨̰𝗿ყყ#77",
+      "first_start": "Jumat, 27 November 2026 pukul 21.07.02",
+      "last_start": "Jumat, 27 November 2026 pukul 21.07.03",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7327296958",
+      "username": "@imortalizadotops",
+      "name": "imortalizado [ rehat ]",
+      "first_start": "Jumat, 27 November 2026 pukul 21.15.22",
+      "last_start": "Jumat, 27 November 2026 pukul 21.15.42",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9013332528",
+      "username": "@hamzMdd",
+      "name": "HamzNotDev",
+      "first_start": "Jumat, 27 November 2026 pukul 22.33.14",
+      "last_start": "Jumat, 27 November 2026 pukul 22.33.15",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8935411571",
+      "username": "Tidak ada",
+      "name": "MEI MEI",
+      "first_start": "Jumat, 27 November 2026 pukul 22.33.47",
+      "last_start": "Jumat, 27 November 2026 pukul 22.33.49",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8799486294",
+      "username": "@Zectopay",
+      "name": "ZECTO PAY",
+      "first_start": "Sabtu, 28 November 2026 pukul 00.57.39",
+      "last_start": "Sabtu, 28 November 2026 pukul 00.57.40",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8669919072",
+      "username": "@noahsch",
+      "name": "Noah",
+      "first_start": "Sabtu, 28 November 2026 pukul 01.56.50",
+      "last_start": "Jumat, 18 Desember 2026 pukul 12.37.19",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7288140321",
+      "username": "@onlylexyz",
+      "name": "LEXYZ4YOU",
+      "first_start": "Sabtu, 28 November 2026 pukul 06.04.59",
+      "last_start": "Sabtu, 28 November 2026 pukul 06.04.59",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7956887903",
+      "username": "@coconuting",
+      "name": "Ilovecoconut",
+      "first_start": "Sabtu, 28 November 2026 pukul 13.00.28",
+      "last_start": "Sabtu, 28 November 2026 pukul 13.00.29",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6358337580",
+      "username": "@frgslore",
+      "name": "FREGAS LOREO",
+      "first_start": "Sabtu, 28 November 2026 pukul 13.42.00",
+      "last_start": "Sabtu, 28 November 2026 pukul 13.42.01",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5559751246",
+      "username": "@cpamat",
+      "name": "abdy. gg",
+      "first_start": "Sabtu, 28 November 2026 pukul 15.10.53",
+      "last_start": "Sabtu, 28 November 2026 pukul 15.10.53",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7698057736",
+      "username": "@maklupoke",
+      "name": "𝒑𝒂𝒋𝒓𝒊𝒍 𝒇𝒐𝒓𝒆𝒔𝒄𝒕",
+      "first_start": "Sabtu, 28 November 2026 pukul 15.11.40",
+      "last_start": "Jumat, 18 Desember 2026 pukul 12.37.19",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1465222228",
+      "username": "@andzzf",
+      "name": "𝐀𝐧𝐝𝐳𝐳 某",
+      "first_start": "Sabtu, 28 November 2026 pukul 15.14.55",
+      "last_start": "Sabtu, 28 November 2026 pukul 15.14.56",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8713611748",
+      "username": "@RealYuuya",
+      "name": "❅ᯓ𝑌𝑼𝑼𝒀𝑨 ᠍᠍᠍᠍᠍᠍᠍᠍᠍᠍᠍᠍᠍",
+      "first_start": "Sabtu, 28 November 2026 pukul 22.09.31",
+      "last_start": "Sabtu, 28 November 2026 pukul 22.09.32",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8817986403",
+      "username": "@FIRZSTORE1",
+      "name": "˙⋆𝙁✞𝙍𝙕𝙎𝙏𝙊𝙍𝙀•𝙄𝘿♛⃝𝑲𝒊𝒏𝒈",
+      "first_start": "Sabtu, 28 November 2026 pukul 22.36.56",
+      "last_start": "Minggu, 29 November 2026 pukul 21.57.05",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "17401027",
+      "username": "@Vnrcv",
+      "name": "￴ ￴ʀᴧɴ",
+      "first_start": "Minggu, 29 November 2026 pukul 02.17.37",
+      "last_start": "Minggu, 29 November 2026 pukul 02.17.38",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1735828647",
+      "username": "@K244N",
+      "name": "MK STORE",
+      "first_start": "Minggu, 29 November 2026 pukul 03.40.21",
+      "last_start": "Minggu, 29 November 2026 pukul 03.40.22",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7080070452",
+      "username": "@Fhanz15",
+      "name": "Fhanz",
+      "first_start": "Minggu, 29 November 2026 pukul 06.37.51",
+      "last_start": "Minggu, 29 November 2026 pukul 06.37.51",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7549617197",
+      "username": "Tidak ada",
+      "name": "Support CoinDesk Service",
+      "first_start": "Minggu, 29 November 2026 pukul 09.50.52",
+      "last_start": "Minggu, 29 November 2026 pukul 09.50.52",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1232074698",
+      "username": "@devitads",
+      "name": "vytaa #𝐊!𝐨𝐦𝐚",
+      "first_start": "Minggu, 29 November 2026 pukul 12.27.08",
+      "last_start": "Minggu, 29 November 2026 pukul 12.27.09",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1104170006",
+      "username": "@costaquens",
+      "name": "ilysmkaii ༒ #𝐓𝐄𝐗𝐀𝐒 #𝐊!𝐨𝐦𝐚",
+      "first_start": "Minggu, 29 November 2026 pukul 13.26.05",
+      "last_start": "Minggu, 29 November 2026 pukul 13.26.07",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8578740841",
+      "username": "@ndooareuokayy",
+      "name": "ᯓ𝐧𝐝𝐨𝐨𝐢𝐬𝐛𝐚𝐜𝐤—времеедазапочнемноваглава",
+      "first_start": "Minggu, 29 November 2026 pukul 15.12.39",
+      "last_start": "Sabtu, 5 Desember 2026 pukul 00.59.12",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8829210672",
+      "username": "@yoxnodelll",
+      "name": "ʏᴏxɴᴏᴅᴇʟʟʟ!!!! [ᴏғɪᴄɪᴀʟ]",
+      "first_start": "Minggu, 29 November 2026 pukul 18.30.25",
+      "last_start": "Rabu, 16 Desember 2026 pukul 17.21.41",
+      "total_start": 2,
+      "balance": 15000,
+      "balance_updated_at": 1797416986914
+    },
+    {
+      "id": "7412695776",
+      "username": "@narckz",
+      "name": "Nar",
+      "first_start": "Minggu, 29 November 2026 pukul 18.34.32",
+      "last_start": "Minggu, 29 November 2026 pukul 18.34.32",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1611873001",
+      "username": "@DarkArmufax",
+      "name": "ᯓ𝐀𝐑𝐌𝐔𝐅𝐀彡",
+      "first_start": "Minggu, 29 November 2026 pukul 19.49.38",
+      "last_start": "Minggu, 29 November 2026 pukul 19.49.38",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7743240487",
+      "username": "@LalzNotdev",
+      "name": "ilysmlalzx̌✶𝕷𝖔𝖈𝖚𝖘280#4Tos#𝐊𝐀𝐈𝐒𝐄𝐑𝐔𝟖𝟖𝟖#𝐒𝐇𝐎𝐖𝟕𝟕𝟕",
+      "first_start": "Minggu, 29 November 2026 pukul 20.26.14",
+      "last_start": "Minggu, 29 November 2026 pukul 20.26.15",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9128828206",
+      "username": "@parkyoujoungg",
+      "name": "— P4ЯK",
+      "first_start": "Minggu, 29 November 2026 pukul 22.26.43",
+      "last_start": "Minggu, 29 November 2026 pukul 22.26.43",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8634019589",
+      "username": "@csartapedia",
+      "name": "𝐓𝐔𝐀𝐍 𝐌𝐔𝐃𝐀 𝐀𝐑𝐓𝐀 #4Tos",
+      "first_start": "Senin, 30 November 2026 pukul 12.38.49",
+      "last_start": "Senin, 30 November 2026 pukul 12.38.50",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8522437868",
+      "username": "@hanzwoi",
+      "name": "Rexsi",
+      "first_start": "Senin, 30 November 2026 pukul 13.54.57",
+      "last_start": "Senin, 30 November 2026 pukul 13.54.58",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8943597864",
+      "username": "@Encup098",
+      "name": "Azriel",
+      "first_start": "Senin, 30 November 2026 pukul 14.08.09",
+      "last_start": "Senin, 30 November 2026 pukul 14.08.10",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7283729833",
+      "username": "@Kyahhhh1",
+      "name": "𝐗𝐯𝐚𝐧𝐞𝐬𝐜𝐭 Fanzztyz",
+      "first_start": "Senin, 30 November 2026 pukul 17.42.49",
+      "last_start": "Senin, 30 November 2026 pukul 17.43.10",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1701118780",
+      "username": "@Dexmore",
+      "name": ". ݁˖𝔇𝔢𝔵𝔱𝔢𝔯 | Morgan",
+      "first_start": "Senin, 30 November 2026 pukul 21.03.26",
+      "last_start": "Senin, 30 November 2026 pukul 21.03.26",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1349829232",
+      "username": "@XRamji",
+      "name": "𝗥𝗮𝗺𝗷𝗶 々〢α𝐦̰𝐨̰𝗿ყყ#77",
+      "first_start": "Senin, 30 November 2026 pukul 22.23.29",
+      "last_start": "Kamis, 3 Desember 2026 pukul 10.51.19",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8295616492",
+      "username": "@Bertz1233",
+      "name": "𝐁𝐄𝐑𝐓𝐙 𝐆𝐀𝐍𝐓𝐄𝐍𝐆 𝐄𝐘𝐘 😹",
+      "first_start": "Selasa, 1 Desember 2026 pukul 13.47.15",
+      "last_start": "Selasa, 1 Desember 2026 pukul 13.47.16",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8622814370",
+      "username": "@FoxxenS",
+      "name": "ᯓ𝗙𝗼𝘅𝘅𝗲𝗻 𝐀𝐭𝐝𝐁❂𝐘𝐒 🪽",
+      "first_start": "Selasa, 1 Desember 2026 pukul 16.39.58",
+      "last_start": "Selasa, 1 Desember 2026 pukul 16.39.59",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5549113815",
+      "username": "@kevinxddd",
+      "name": "𝑽𝒊𝒏𝒙 ✕ 𝑽𝑿-𝑺𝒆𝒂𝒍𝒊𝒐𝒏 𝄵 #4Tos",
+      "first_start": "Selasa, 1 Desember 2026 pukul 16.46.17",
+      "last_start": "Sabtu, 5 Desember 2026 pukul 09.54.43",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5945602054",
+      "username": "@ArrssxX770",
+      "name": "𝙎𝙮𝙠𝙠𝙭 Arrsxx魔癫霸777",
+      "first_start": "Selasa, 1 Desember 2026 pukul 20.14.50",
+      "last_start": "Selasa, 1 Desember 2026 pukul 20.14.50",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8975417034",
+      "username": "@KinkTubagus",
+      "name": "TUBAGUS IS BAKK",
+      "first_start": "Selasa, 1 Desember 2026 pukul 21.42.21",
+      "last_start": "Selasa, 1 Desember 2026 pukul 21.42.21",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8993263031",
+      "username": "@panzcpt",
+      "name": "⏤͟͟𝐗𝟕𝟔 ⏤͟͟͞͞𝗣𝗔𝗡𝗭",
+      "first_start": "Rabu, 2 Desember 2026 pukul 05.12.32",
+      "last_start": "Rabu, 2 Desember 2026 pukul 05.12.32",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5393367070",
+      "username": "Tidak ada",
+      "name": "hah lu",
+      "first_start": "Rabu, 2 Desember 2026 pukul 09.36.01",
+      "last_start": "Rabu, 2 Desember 2026 pukul 09.36.02",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8949240690",
+      "username": "@byyysya",
+      "name": "ボペル",
+      "first_start": "Kamis, 3 Desember 2026 pukul 00.39.13",
+      "last_start": "Kamis, 3 Desember 2026 pukul 00.39.14",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7960683105",
+      "username": "@Soullwod",
+      "name": "Soull Soullwood",
+      "first_start": "Kamis, 3 Desember 2026 pukul 15.48.14",
+      "last_start": "Kamis, 3 Desember 2026 pukul 15.48.15",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8106964781",
+      "username": "@zanzXDX",
+      "name": "ᯓ 𝙕 𝘼 𝙉 𝙕 𝙓 𝘿 𝙓 𝚌𝚛𝚘𝚠𝚗 || 𝘼 𝙉 𝙏 𝙄 𝙏 𝙐 𝙈 𝘽 𝘼 𝙉 𝙂 #winter (⩇⩇:⩇⩇) 𓇢",
+      "first_start": "Kamis, 3 Desember 2026 pukul 16.32.17",
+      "last_start": "Kamis, 3 Desember 2026 pukul 16.32.18",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7770204082",
+      "username": "@KenzXd7",
+      "name": "𝙺𝚎𝚗𝚣𝚇𝙳",
+      "first_start": "Kamis, 3 Desember 2026 pukul 16.37.18",
+      "last_start": "Kamis, 3 Desember 2026 pukul 16.37.18",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5414127906",
+      "username": "@JazzPromosi",
+      "name": "𝖩𝖺𝗓𝗓𝖧𝖾𝗇𝗀𝗄𝖾𝗋 [ᴋʜᴜsᴜs ᴘʀᴏᴍᴏsɪ]",
+      "first_start": "Jumat, 4 Desember 2026 pukul 01.34.00",
+      "last_start": "Jumat, 4 Desember 2026 pukul 01.34.01",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7152254387",
+      "username": "@leefucek",
+      "name": "⎯͟𝙇𝙚𝙚 𝑺𝒚𝑵𝑫",
+      "first_start": "Jumat, 4 Desember 2026 pukul 09.52.04",
+      "last_start": "Jumat, 4 Desember 2026 pukul 09.52.04",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 1796905967628
+    },
+    {
+      "id": "8442566026",
+      "username": "@CaaCfr",
+      "name": "і`ᥲm cαcα 🪽",
+      "first_start": "Jumat, 4 Desember 2026 pukul 13.27.22",
+      "last_start": "Jumat, 4 Desember 2026 pukul 13.27.23",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6880342173",
+      "username": "@Anggareal100",
+      "name": "ANGGA||𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥||#4Tos",
+      "first_start": "Jumat, 4 Desember 2026 pukul 14.05.53",
+      "last_start": "Jumat, 4 Desember 2026 pukul 14.05.54",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8335856026",
+      "username": "@angelashan14",
+      "name": "Angels x 𝐋𝐲𝐧",
+      "first_start": "Jumat, 4 Desember 2026 pukul 16.34.20",
+      "last_start": "Jumat, 4 Desember 2026 pukul 16.34.20",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1946935507",
+      "username": "@kWanita",
+      "name": "béatrice. mirror typing",
+      "first_start": "Jumat, 4 Desember 2026 pukul 17.23.44",
+      "last_start": "Jumat, 4 Desember 2026 pukul 17.23.44",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8382472176",
+      "username": "@LangXjailbreak",
+      "name": "Hope #Celtics",
+      "first_start": "Jumat, 4 Desember 2026 pukul 19.55.08",
+      "last_start": "Jumat, 4 Desember 2026 pukul 19.55.18",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7520587415",
+      "username": "@ibrawkwk",
+      "name": "Ibra",
+      "first_start": "Jumat, 4 Desember 2026 pukul 20.41.55",
+      "last_start": "Jumat, 4 Desember 2026 pukul 20.41.57",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8675195029",
+      "username": "@yanzx_go",
+      "name": "︻╦̵̵ ╤── 𝕐𝕒𝕟𝕫𝕩 - ⁍ 𝟏𝟗𝟒𝟓 ✶",
+      "first_start": "Sabtu, 5 Desember 2026 pukul 08.24.12",
+      "last_start": "Sabtu, 5 Desember 2026 pukul 08.24.12",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8022265823",
+      "username": "@afdal_riL",
+      "name": "ᯓ𝐀𝐂𝐍𝐂 𝒹𝒶𝓁𝓏𝓏 👾💤",
+      "first_start": "Sabtu, 5 Desember 2026 pukul 11.48.37",
+      "last_start": "Jumat, 18 Desember 2026 pukul 12.37.20",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5054547166",
+      "username": "@Zyrexoffc3",
+      "name": "🎭 𐌶𐍅𐍂𐌴𐍇 Official ❗",
+      "first_start": "Sabtu, 5 Desember 2026 pukul 14.04.31",
+      "last_start": "Sabtu, 5 Desember 2026 pukul 14.04.32",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8233992441",
+      "username": "@renzstor",
+      "name": "⏤͟͟͞͞𝐃𝐂𝐌𝐓 || 亗 𝙍𝘼𝙉𝙕 乂 #4Tos",
+      "first_start": "Sabtu, 5 Desember 2026 pukul 22.01.54",
+      "last_start": "Sabtu, 5 Desember 2026 pukul 22.02.05",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9097503837",
+      "username": "@doraxwel",
+      "name": "dan viyxzz",
+      "first_start": "Sabtu, 5 Desember 2026 pukul 22.05.09",
+      "last_start": "Sabtu, 5 Desember 2026 pukul 22.05.09",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9100625679",
+      "username": "@primedragonv",
+      "name": "Android Someone",
+      "first_start": "Sabtu, 5 Desember 2026 pukul 22.49.50",
+      "last_start": "Selasa, 8 Desember 2026 pukul 00.56.53",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9085715755",
+      "username": "@revzback",
+      "name": "revz",
+      "first_start": "Minggu, 6 Desember 2026 pukul 00.07.47",
+      "last_start": "Minggu, 6 Desember 2026 pukul 00.07.47",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9082620862",
+      "username": "@Rend_md",
+      "name": "𝐑𝐞𝐧",
+      "first_start": "Minggu, 6 Desember 2026 pukul 08.09.15",
+      "last_start": "Minggu, 6 Desember 2026 pukul 08.09.16",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7768460833",
+      "username": "@Fathy09ry",
+      "name": "ThyyAre",
+      "first_start": "Minggu, 6 Desember 2026 pukul 08.10.45",
+      "last_start": "Minggu, 6 Desember 2026 pukul 21.07.12",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1170843424",
+      "username": "@SVANEST",
+      "name": "Kenz 𝐍𝐞𝐜𝐫𝐨 𝟏𝟗𝟒𝟓",
+      "first_start": "Minggu, 6 Desember 2026 pukul 16.03.18",
+      "last_start": "Minggu, 6 Desember 2026 pukul 16.03.46",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8697072014",
+      "username": "@syernnn",
+      "name": "ׅ ֺ აɞ ׅ 𝖲𝖾𝗋𝗒𝗇𝗇 ׅ 🌸💭",
+      "first_start": "Minggu, 6 Desember 2026 pukul 18.56.11",
+      "last_start": "Minggu, 6 Desember 2026 pukul 18.56.11",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7323133347",
+      "username": "@weforsax7",
+      "name": "𝒐𝒌𝒔𝒚𝒂 𝒇𝒐𝒓𝒕𝒘𝒚𝒏𝒕𝒚",
+      "first_start": "Minggu, 6 Desember 2026 pukul 19.41.05",
+      "last_start": "Minggu, 6 Desember 2026 pukul 19.41.06",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8324456576",
+      "username": "@ownfloostore",
+      "name": "𝖿𝗅𝗈𝗈 | 𝗈𝗇 𝖿𝖺𝗌𝗍",
+      "first_start": "Minggu, 6 Desember 2026 pukul 19.54.08",
+      "last_start": "Minggu, 6 Desember 2026 pukul 19.54.08",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7545436456",
+      "username": "@fanzidoffc",
+      "name": "『ꜰᴀɴᴢ ᴀᴅᴍɪɴ』 off",
+      "first_start": "Minggu, 6 Desember 2026 pukul 20.31.30",
+      "last_start": "Minggu, 6 Desember 2026 pukul 20.31.30",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6877102514",
+      "username": "@Nothingnekk",
+      "name": "Nothing",
+      "first_start": "Minggu, 6 Desember 2026 pukul 20.51.24",
+      "last_start": "Minggu, 6 Desember 2026 pukul 20.51.52",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8880526549",
+      "username": "Tidak ada",
+      "name": "Famous Malik",
+      "first_start": "Senin, 7 Desember 2026 pukul 03.01.04",
+      "last_start": "Senin, 7 Desember 2026 pukul 03.01.05",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8522905377",
+      "username": "@aldiprojet",
+      "name": "𝕯𝖗 ⏤͟͟aldizzxx || 3399 [ PENSI TIPIS² ]",
+      "first_start": "Selasa, 8 Desember 2026 pukul 05.01.08",
+      "last_start": "Selasa, 8 Desember 2026 pukul 05.01.08",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8896056737",
+      "username": "@IWANXK",
+      "name": "ᏆᏔᎪΝХК 🕸️ | ボ",
+      "first_start": "Selasa, 8 Desember 2026 pukul 09.31.57",
+      "last_start": "Selasa, 8 Desember 2026 pukul 10.57.19",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1963390660",
+      "username": "@hhddfyu",
+      "name": "𝗯𝗯𝘃",
+      "first_start": "Selasa, 8 Desember 2026 pukul 14.17.08",
+      "last_start": "Selasa, 8 Desember 2026 pukul 14.17.09",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6050123090",
+      "username": "@zogile",
+      "name": "𝒇𝒐𝒓𝟐𝒕 || Sànzy . 𖨌ktrz - azóry",
+      "first_start": "Selasa, 8 Desember 2026 pukul 14.52.11",
+      "last_start": "Selasa, 8 Desember 2026 pukul 14.52.11",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8856824009",
+      "username": "@Aniaihr8e",
+      "name": "Noway😡",
+      "first_start": "Selasa, 8 Desember 2026 pukul 19.43.18",
+      "last_start": "Selasa, 8 Desember 2026 pukul 19.43.19",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1684594855",
+      "username": "@danzflvrr",
+      "name": "꧁༺ 𝓓𝓪𝓷𝔃𝓯𝓵𝓿𝓻𝓻𝓻𝓻𝟔𝟔𝟔 ༻꧂",
+      "first_start": "Selasa, 8 Desember 2026 pukul 22.28.00",
+      "last_start": "Selasa, 8 Desember 2026 pukul 22.30.14",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1868222416",
+      "username": "@RamzxxTzyy",
+      "name": "𝑹𝒂𝒎𝒂 𝑺𝒖𝒌𝒂 𝑰𝒃𝒂𝒅𝒂𝒉 [On Besok Pulsek]",
+      "first_start": "Selasa, 8 Desember 2026 pukul 22.29.19",
+      "last_start": "Selasa, 8 Desember 2026 pukul 22.29.32",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1959660395",
+      "username": "@vinzzsukakmu",
+      "name": "⏤͟͟͞͞𝐃𝐂𝐌𝐓 || 𝗩𝗜𝗡𝗭𝗭 (PUSH SALDO) #67",
+      "first_start": "Selasa, 8 Desember 2026 pukul 22.30.24",
+      "last_start": "Selasa, 8 Desember 2026 pukul 22.30.39",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1980364845",
+      "username": "@harambal021",
+      "name": "minsu#4Tos",
+      "first_start": "Selasa, 8 Desember 2026 pukul 22.31.14",
+      "last_start": "Selasa, 8 Desember 2026 pukul 22.31.15",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1936559395",
+      "username": "@depaaxvc",
+      "name": "𝑫𝑬𝑷𝒁𝒁 𝑴𝒐𝑫𝒛",
+      "first_start": "Selasa, 8 Desember 2026 pukul 22.32.18",
+      "last_start": "Selasa, 8 Desember 2026 pukul 22.32.25",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5281371424",
+      "username": "@Dimxzy4X",
+      "name": "DimXzy4X1337",
+      "first_start": "Selasa, 8 Desember 2026 pukul 22.39.15",
+      "last_start": "Selasa, 8 Desember 2026 pukul 22.39.16",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8863472316",
+      "username": "@Vanzzrikudo",
+      "name": "𝙑𝙖𝙣𝙯𝙯 𝙊𝙛𝙛𝙞𝙘𝙞𝙖𝙡 | 𝘿𝙞𝙜𝙞𝙩𝙖𝙡 𝘾𝙡𝙤𝙪𝙙",
+      "first_start": "Selasa, 8 Desember 2026 pukul 22.42.19",
+      "last_start": "Selasa, 8 Desember 2026 pukul 22.42.20",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8476604385",
+      "username": "@ortulomiskin",
+      "name": "Zalien𝐎𝐧𝐞𝟔𝟔 #4Tos - 𝙀𝙭𝙚𝙘𝙪𝙩𝙚𝙙",
+      "first_start": "Selasa, 8 Desember 2026 pukul 22.49.26",
+      "last_start": "Selasa, 8 Desember 2026 pukul 22.49.27",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6811857909",
+      "username": "@MoruWasHere",
+      "name": "⸸ 𝒙𝒗𝒂𝒏̌𝒆𝒔𝒄𝒕 𝐌𝐨𝐫𝐮 #4Tos #AllStar! 𖤓",
+      "first_start": "Selasa, 8 Desember 2026 pukul 22.51.32",
+      "last_start": "Selasa, 8 Desember 2026 pukul 22.51.32",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8865268706",
+      "username": "@Vixixiee",
+      "name": "Vionyx",
+      "first_start": "Selasa, 8 Desember 2026 pukul 22.54.00",
+      "last_start": "Selasa, 8 Desember 2026 pukul 22.54.00",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8751344455",
+      "username": "@vinkateV",
+      "name": "Azizzz99999",
+      "first_start": "Selasa, 8 Desember 2026 pukul 22.56.31",
+      "last_start": "Selasa, 8 Desember 2026 pukul 22.56.35",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6066243960",
+      "username": "@DOUYINLIO",
+      "name": "乂 𝙸̶𝙼̶ 𝙵̶𝙰̶𝙽̶𝙽̶ 𝙳̶`̶𝙽̶𝟷̶𝙺̶𝙰̶ • 𝑴𝒆𝒛𝒛𝒂𝒍𝒖𝒏𝒂 乂",
+      "first_start": "Selasa, 8 Desember 2026 pukul 22.58.46",
+      "last_start": "Selasa, 8 Desember 2026 pukul 22.58.48",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8817626796",
+      "username": "@klaeeex",
+      "name": "kle",
+      "first_start": "Selasa, 8 Desember 2026 pukul 23.01.17",
+      "last_start": "Selasa, 8 Desember 2026 pukul 23.01.17",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1499054414",
+      "username": "@Maupensi_jual",
+      "name": "ＪＩＭＯＩVIANI.𝙺𝙸𝙽𝚁𝚁𝙶𝚁𝙸𝙿",
+      "first_start": "Selasa, 8 Desember 2026 pukul 23.21.15",
+      "last_start": "Sabtu, 12 Desember 2026 pukul 03.48.06",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 1797023276439
+    },
+    {
+      "id": "8773456981",
+      "username": "@Riiaja",
+      "name": "Rii(open apk bugxfoto live)",
+      "first_start": "Selasa, 8 Desember 2026 pukul 23.36.21",
+      "last_start": "Selasa, 8 Desember 2026 pukul 23.36.32",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5241545213",
+      "username": "@rapwyx",
+      "name": "Monrçhy привет",
+      "first_start": "Rabu, 9 Desember 2026 pukul 02.24.09",
+      "last_start": "Rabu, 9 Desember 2026 pukul 02.24.10",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1446442744",
+      "username": "@KairoxPrivat",
+      "name": "𝐊4𝐈𝐑𝐎𝐗",
+      "first_start": "Rabu, 9 Desember 2026 pukul 03.11.27",
+      "last_start": "Rabu, 9 Desember 2026 pukul 03.11.27",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1364883567",
+      "username": "@XzennK",
+      "name": "zen",
+      "first_start": "Rabu, 9 Desember 2026 pukul 04.35.14",
+      "last_start": "Rabu, 9 Desember 2026 pukul 04.35.15",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1470090085",
+      "username": "@lgersang",
+      "name": "Nate",
+      "first_start": "Rabu, 9 Desember 2026 pukul 05.22.15",
+      "last_start": "Minggu, 13 Desember 2026 pukul 13.37.07",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8837054284",
+      "username": "@ciiimi23",
+      "name": "𝙁𝙍𝙉𝙓𝙓 00.1 𝕏 𝙑𝙎𝙏𝙍 ✨",
+      "first_start": "Rabu, 9 Desember 2026 pukul 05.43.29",
+      "last_start": "Rabu, 9 Desember 2026 pukul 05.43.29",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7994110881",
+      "username": "@anhonimsz",
+      "name": "╋𝕶𝕴𝕭𝖅𝖅𝖅||𝐍𝐚𝐤𝐚𝐠𝐚𝐰𝐚╋ (OPEN JASTAG,NOKTEL,NOKOS,UBOT,JASA UNLIMIT TELE,DLL)",
+      "first_start": "Rabu, 9 Desember 2026 pukul 06.21.31",
+      "last_start": "Rabu, 9 Desember 2026 pukul 06.21.32",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1487067304",
+      "username": "@YnzZz8",
+      "name": "𝗟𝗼𝗻𝗲𝗹𝘆` 𝙔𝙉𝙕 (⩇⩇:⩇⩇)彡",
+      "first_start": "Rabu, 9 Desember 2026 pukul 06.24.21",
+      "last_start": "Rabu, 9 Desember 2026 pukul 06.24.22",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1693587757",
+      "username": "@cyxzga",
+      "name": "𝑨𝒏𝒈𝒈𝒂 # 𝑴𝒆𝒛𝒛𝒂𝒍𝒖𝒏𝒂 𝒇𝒐𝒓𝒕𝒘𝒚𝒏𝒕𝒚",
+      "first_start": "Rabu, 9 Desember 2026 pukul 07.02.40",
+      "last_start": "Rabu, 9 Desember 2026 pukul 07.02.40",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8755936546",
+      "username": "@yudaofficialid",
+      "name": "yuda ツ",
+      "first_start": "Rabu, 9 Desember 2026 pukul 08.27.00",
+      "last_start": "Rabu, 9 Desember 2026 pukul 08.27.00",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9158408971",
+      "username": "@Northrajaiblis",
+      "name": "𝖓𝖔𝖗𝖙𝖍 #K!oma 愛 𝑶𝟐𝑯",
+      "first_start": "Rabu, 9 Desember 2026 pukul 09.45.11",
+      "last_start": "Rabu, 9 Desember 2026 pukul 09.45.12",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7478169019",
+      "username": "@Cumanrenzx",
+      "name": "• —𝑵̲̅𝑶𝑿 𝑫𝒓𝒆𝒏𝒙 影 ZEL {off ujian}",
+      "first_start": "Rabu, 9 Desember 2026 pukul 10.29.42",
+      "last_start": "Rabu, 9 Desember 2026 pukul 10.29.43",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8507078981",
+      "username": "@restu_stur",
+      "name": "⏤͟͟͞͞𝗤𝗤𝗦 제 𝗫𝗩 - Restu'╫𝐮𝐧𝐭𝐞𝐫✶ || 𝐄𝐗𝐒𝐎𝐑𝐂𝐈𝐓𝐘 ‡𝚅𝟒𝚅𝙴𝚁𝙳𝙴",
+      "first_start": "Rabu, 9 Desember 2026 pukul 11.04.43",
+      "last_start": "Rabu, 9 Desember 2026 pukul 11.04.44",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7994950438",
+      "username": "@Gilzzgtng",
+      "name": "Гилзкси",
+      "first_start": "Rabu, 9 Desember 2026 pukul 11.52.52",
+      "last_start": "Rabu, 9 Desember 2026 pukul 11.53.05",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8110682241",
+      "username": "@YannLyoraa",
+      "name": "𝑌𝑎𝑛𝑛𝐿𝑦𝑜𝑟𝑎𝑎 store (Customer Store)",
+      "first_start": "Rabu, 9 Desember 2026 pukul 12.07.58",
+      "last_start": "Rabu, 9 Desember 2026 pukul 12.07.58",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8352255422",
+      "username": "@Hanzdisini",
+      "name": "!¡ ilysmHanz ×",
+      "first_start": "Rabu, 9 Desember 2026 pukul 15.20.14",
+      "last_start": "Rabu, 9 Desember 2026 pukul 15.20.15",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1239854604",
+      "username": "@Yunghann",
+      "name": "⏤͟͟͞⌥𝙁𝙪𝙣𝙠𝙮 ✘ 𝙃𝙖𝙣𝙯𝙯",
+      "first_start": "Rabu, 9 Desember 2026 pukul 15.27.43",
+      "last_start": "Kamis, 10 Desember 2026 pukul 20.25.36",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8905511796",
+      "username": "@XPLONERY",
+      "name": "⏤͟͞𝑿𝑷𝑳𝑶𝑵𝑬𝑹𝒀メ",
+      "first_start": "Rabu, 9 Desember 2026 pukul 17.13.36",
+      "last_start": "Rabu, 9 Desember 2026 pukul 17.52.13",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1684170976",
+      "username": "@MARSELOFC",
+      "name": "⸸𝐱𝐯𝐚𝐧𝐞𝐬𝐜𝐭 𝐦𝐚𝐫𝐬𝐞𝐥",
+      "first_start": "Rabu, 9 Desember 2026 pukul 18.27.14",
+      "last_start": "Rabu, 9 Desember 2026 pukul 18.27.26",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8440578425",
+      "username": "@Arvindnishad90776586",
+      "name": "Arvind",
+      "first_start": "Rabu, 9 Desember 2026 pukul 19.06.09",
+      "last_start": "Rabu, 9 Desember 2026 pukul 19.06.09",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8784795093",
+      "username": "@zennn33",
+      "name": "ⓘ 𝙆𝙔 `𝙍𝙞𝙞 ཧོ",
+      "first_start": "Kamis, 10 Desember 2026 pukul 04.00.28",
+      "last_start": "Kamis, 10 Desember 2026 pukul 04.00.28",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1118265300",
+      "username": "@afnyy13",
+      "name": "𝘼𝙁𝙉𝙔𝙑𝙊𝙄𝘿",
+      "first_start": "Kamis, 10 Desember 2026 pukul 05.25.29",
+      "last_start": "Kamis, 10 Desember 2026 pukul 05.25.29",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7485005188",
+      "username": "@agandhizyy666",
+      "name": "arigandhizyy_.",
+      "first_start": "Kamis, 10 Desember 2026 pukul 08.16.39",
+      "last_start": "Minggu, 13 Desember 2026 pukul 08.25.25",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8868494052",
+      "username": "@Anakjahatwilmods",
+      "name": "#XOXO 𝑼𝑵𝑬𝑿𝑺𝑨.𝑬𝑑𝑬 [𝑶𝑵𝑳𝑰𝑵𝑬]𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭",
+      "first_start": "Kamis, 10 Desember 2026 pukul 11.12.55",
+      "last_start": "Kamis, 10 Desember 2026 pukul 11.12.55",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8899218266",
+      "username": "@markoe36",
+      "name": "Zamzam",
+      "first_start": "Kamis, 10 Desember 2026 pukul 11.41.50",
+      "last_start": "Kamis, 10 Desember 2026 pukul 11.41.50",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1169649986",
+      "username": "@FixzzReal1",
+      "name": "Ф𝘍𝘪𝘹𝘻𝘻𝗟𝗼𝗴𝘀∆",
+      "first_start": "Kamis, 10 Desember 2026 pukul 12.09.27",
+      "last_start": "Jumat, 18 Desember 2026 pukul 14.00.34",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7561715204",
+      "username": "@RILZ_WINTER",
+      "name": "ᯓ #𝐒𝐀𝐍𝐗𝐂𝐘 𝗥𝗜𝗟𝗭 (⩇⩇:⩇⩇)",
+      "first_start": "Kamis, 10 Desember 2026 pukul 13.07.26",
+      "last_start": "Kamis, 10 Desember 2026 pukul 13.07.26",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1862424253",
+      "username": "@Madgaskar12",
+      "name": "Hfidz'",
+      "first_start": "Kamis, 10 Desember 2026 pukul 16.49.40",
+      "last_start": "Kamis, 10 Desember 2026 pukul 16.49.40",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "884304385",
+      "username": "@coallyyy",
+      "name": "Sintia",
+      "first_start": "Kamis, 10 Desember 2026 pukul 17.57.51",
+      "last_start": "Kamis, 10 Desember 2026 pukul 17.57.51",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5484676102",
+      "username": "@yatimtolol14",
+      "name": "— 𝗝𝗮𝗸𝘇𝘇 𝗙𝗼𝗿𝟮𝘁",
+      "first_start": "Kamis, 10 Desember 2026 pukul 19.26.05",
+      "last_start": "Kamis, 10 Desember 2026 pukul 19.26.06",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8625152792",
+      "username": "@EdgarStoreReal1",
+      "name": "Edgar Store Real",
+      "first_start": "Kamis, 10 Desember 2026 pukul 19.51.56",
+      "last_start": "Kamis, 10 Desember 2026 pukul 19.51.57",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6844608993",
+      "username": "@fixzznewerax",
+      "name": "GANTI ACC KLO AD AP2 CHAT @FixzzReal1",
+      "first_start": "Kamis, 10 Desember 2026 pukul 20.01.56",
+      "last_start": "Kamis, 10 Desember 2026 pukul 20.01.57",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7762443087",
+      "username": "@Ramaorangnyapendendam",
+      "name": "RAMA XD (open jasa suntik sosmed) 𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭| 𝐉𝐱𝐓𝐲𓂀",
+      "first_start": "Jumat, 11 Desember 2026 pukul 15.50.45",
+      "last_start": "Jumat, 11 Desember 2026 pukul 15.50.46",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8739322629",
+      "username": "@rzzfvck27",
+      "name": "rezzfvck",
+      "first_start": "Jumat, 11 Desember 2026 pukul 21.11.59",
+      "last_start": "Jumat, 11 Desember 2026 pukul 21.11.59",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8724379412",
+      "username": "@yoogzzzzz",
+      "name": "YOGz",
+      "first_start": "Jumat, 11 Desember 2026 pukul 23.22.49",
+      "last_start": "Jumat, 11 Desember 2026 pukul 23.22.50",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8713969311",
+      "username": "@lauu_siape",
+      "name": "𝙍𝙖𝙯𝙤𝙧 #OTF",
+      "first_start": "Sabtu, 12 Desember 2026 pukul 00.16.56",
+      "last_start": "Sabtu, 12 Desember 2026 pukul 00.16.57",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8682167750",
+      "username": "@ngorderin",
+      "name": "Ngorderin",
+      "first_start": "Sabtu, 12 Desember 2026 pukul 07.36.59",
+      "last_start": "Sabtu, 12 Desember 2026 pukul 07.37.00",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9010526655",
+      "username": "@rafkaaaahshs",
+      "name": "Amba Angek,😹",
+      "first_start": "Sabtu, 12 Desember 2026 pukul 09.25.16",
+      "last_start": "Sabtu, 12 Desember 2026 pukul 09.25.16",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6018084334",
+      "username": "@rzhhs",
+      "name": "trz",
+      "first_start": "Sabtu, 12 Desember 2026 pukul 11.14.12",
+      "last_start": "Sabtu, 12 Desember 2026 pukul 11.14.13",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6297215863",
+      "username": "@habalzy",
+      "name": "bàłJī",
+      "first_start": "Sabtu, 12 Desember 2026 pukul 14.00.23",
+      "last_start": "Sabtu, 12 Desember 2026 pukul 14.00.24",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9043286107",
+      "username": "Tidak ada",
+      "name": "ZYTA",
+      "first_start": "Sabtu, 12 Desember 2026 pukul 19.05.38",
+      "last_start": "Sabtu, 12 Desember 2026 pukul 19.05.38",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8688847295",
+      "username": "@zeyrezz",
+      "name": "⸸ 𝒙𝒗𝒂𝒏𝒆𝒔𝒄𝒕 𝒓𝒆𝒛𝒛𝒙",
+      "first_start": "Sabtu, 12 Desember 2026 pukul 21.38.32",
+      "last_start": "Sabtu, 12 Desember 2026 pukul 21.38.33",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8271669464",
+      "username": "@HAPISTAMVAN",
+      "name": "🇫 🇮 🇸 🇿 🇿",
+      "first_start": "Sabtu, 12 Desember 2026 pukul 21.58.55",
+      "last_start": "Sabtu, 12 Desember 2026 pukul 21.58.57",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8873961733",
+      "username": "@Ndiixyy2",
+      "name": "߷ ɪ'ᴍ ɴᴅɪɪxʏʏ ᴄʀᴜᴇʟ (Akun Kedua)彡𖣘",
+      "first_start": "Minggu, 13 Desember 2026 pukul 11.37.26",
+      "last_start": "Minggu, 13 Desember 2026 pukul 11.37.26",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8745550221",
+      "username": "@vinzkidz",
+      "name": "vinz||Official||#1",
+      "first_start": "Minggu, 13 Desember 2026 pukul 12.44.17",
+      "last_start": "Minggu, 13 Desember 2026 pukul 12.50.07",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1433040972",
+      "username": "@evilnich",
+      "name": "<\\> EvilClayx",
+      "first_start": "Minggu, 13 Desember 2026 pukul 12.53.38",
+      "last_start": "Minggu, 13 Desember 2026 pukul 12.53.40",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "686464445",
+      "username": "@cvxoz",
+      "name": "dragøn",
+      "first_start": "Minggu, 13 Desember 2026 pukul 13.36.35",
+      "last_start": "Minggu, 13 Desember 2026 pukul 13.36.37",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8416473445",
+      "username": "@agus_md02",
+      "name": "⏤͟͟͞͞𝐃𝐂𝐌𝐓 || AGUSMD",
+      "first_start": "Minggu, 13 Desember 2026 pukul 13.37.20",
+      "last_start": "Minggu, 13 Desember 2026 pukul 13.37.37",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1390705079",
+      "username": "@metzzstecuu",
+      "name": "ᯓ ¡m 𝙢𝙚𝙩𝙯𝙯𝙓 𓆩𓆪 𝑴𝒐𝑫𝒛 #𝐒𝐓 #𝚂𝙷𝙾𝚆𝟽𝟽𝟽",
+      "first_start": "Minggu, 13 Desember 2026 pukul 13.37.50",
+      "last_start": "Minggu, 13 Desember 2026 pukul 13.38.05",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8900850427",
+      "username": "@noxxrorr52",
+      "name": "𝘕𝘰𝘹𝘹々𝘋𝘦𝘷🥷",
+      "first_start": "Minggu, 13 Desember 2026 pukul 13.38.51",
+      "last_start": "Minggu, 13 Desember 2026 pukul 13.39.19",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8276207774",
+      "username": "@bapakmupln",
+      "name": "𝖝aᤨvian #4Tos",
+      "first_start": "Minggu, 13 Desember 2026 pukul 13.39.38",
+      "last_start": "Minggu, 13 Desember 2026 pukul 13.56.22",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6091481777",
+      "username": "@DKaitoadv",
+      "name": "Dadokja",
+      "first_start": "Minggu, 13 Desember 2026 pukul 13.40.50",
+      "last_start": "Minggu, 13 Desember 2026 pukul 13.41.03",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9034819378",
+      "username": "@callmeRifkyv2",
+      "name": "⏤͟͟͞͞𝙍𝙞𝙛𝙠𝙮𝙎𝙖𝙙",
+      "first_start": "Minggu, 13 Desember 2026 pukul 13.42.43",
+      "last_start": "Minggu, 13 Desember 2026 pukul 13.42.49",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8774018483",
+      "username": "@YanzRealacc2",
+      "name": "Yanz 『 GRIMVORA 』",
+      "first_start": "Minggu, 13 Desember 2026 pukul 13.43.25",
+      "last_start": "Minggu, 13 Desember 2026 pukul 13.43.41",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8241884606",
+      "username": "@alkianstecu",
+      "name": "JB SIRGOJO MARKET 👑",
+      "first_start": "Minggu, 13 Desember 2026 pukul 13.51.24",
+      "last_start": "Minggu, 13 Desember 2026 pukul 14.01.04",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6867357593",
+      "username": "@patnotdev67",
+      "name": "𝗥͠𝗮yᤨ͢𝘇",
+      "first_start": "Minggu, 13 Desember 2026 pukul 13.51.45",
+      "last_start": "Minggu, 13 Desember 2026 pukul 13.52.44",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "2112167888",
+      "username": "@XKayzenn",
+      "name": "#𝑲𝒊𝒏𝒌 ⏤͟͟͞͞𝑲𝒂𝒚𝒚 • 𝑫𝒆𝒂𝒕𝒉 𝑵𝒐𝒕𝒆〢𝗮𝗺۪ⱺ𝗿𝗿𝘆#77",
+      "first_start": "Minggu, 13 Desember 2026 pukul 13.57.08",
+      "last_start": "Minggu, 13 Desember 2026 pukul 13.57.10",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7200552318",
+      "username": "@larankece",
+      "name": "⚚",
+      "first_start": "Minggu, 13 Desember 2026 pukul 13.58.55",
+      "last_start": "Minggu, 13 Desember 2026 pukul 13.59.26",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8764844407",
+      "username": "@maklocuih",
+      "name": "A N Y 𐓏",
+      "first_start": "Minggu, 13 Desember 2026 pukul 14.00.27",
+      "last_start": "Selasa, 15 Desember 2026 pukul 22.43.06",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8363745077",
+      "username": "@Zamreals",
+      "name": "zάм 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥 ❄",
+      "first_start": "Minggu, 13 Desember 2026 pukul 14.02.50",
+      "last_start": "Minggu, 13 Desember 2026 pukul 14.03.17",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1792469144",
+      "username": "@biyacak",
+      "name": "C1111",
+      "first_start": "Minggu, 13 Desember 2026 pukul 14.09.48",
+      "last_start": "Minggu, 13 Desember 2026 pukul 14.10.35",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1286937380",
+      "username": "@Luboerzi",
+      "name": "ㅤLú Bó’ěr Zī",
+      "first_start": "Minggu, 13 Desember 2026 pukul 14.15.09",
+      "last_start": "Minggu, 13 Desember 2026 pukul 14.15.17",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9281470050",
+      "username": "@gatel_O",
+      "name": "—͟͞͞𝐊𝐲𝐲𝐳𝐊𝐞𝐳𝐢•友 🕊️(⩇⩇:⩇⩇) 亗",
+      "first_start": "Minggu, 13 Desember 2026 pukul 14.25.09",
+      "last_start": "Minggu, 13 Desember 2026 pukul 14.25.09",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7999798623",
+      "username": "@Nimaldo_17",
+      "name": "Lorwceiaku",
+      "first_start": "Minggu, 13 Desember 2026 pukul 14.29.16",
+      "last_start": "Minggu, 13 Desember 2026 pukul 14.29.16",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6463478730",
+      "username": "@AlwaysKrzzy",
+      "name": "𝑇ℎ𝑒 𝐾𝑟𝑧𝑧𝑦 我",
+      "first_start": "Minggu, 13 Desember 2026 pukul 14.35.03",
+      "last_start": "Minggu, 13 Desember 2026 pukul 14.35.04",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8805000217",
+      "username": "@Ranpyzx",
+      "name": "￴⏤͟𝙁𝘼𝙍𝙄𝙎` 𝙂𝙀𝙇𝙊𝙆",
+      "first_start": "Minggu, 13 Desember 2026 pukul 14.57.15",
+      "last_start": "Minggu, 13 Desember 2026 pukul 14.57.16",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8728036678",
+      "username": "@malzz1212",
+      "name": "malzz",
+      "first_start": "Minggu, 13 Desember 2026 pukul 15.03.25",
+      "last_start": "Minggu, 13 Desember 2026 pukul 15.03.25",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9095982251",
+      "username": "@Rojali1233",
+      "name": "Dezzx",
+      "first_start": "Minggu, 13 Desember 2026 pukul 15.20.21",
+      "last_start": "Minggu, 13 Desember 2026 pukul 15.20.22",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9121462458",
+      "username": "@Alskyv2",
+      "name": "( † ) 𝖎𝖘 𝖆𝖑𝖟",
+      "first_start": "Minggu, 13 Desember 2026 pukul 15.23.33",
+      "last_start": "Minggu, 13 Desember 2026 pukul 15.23.34",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6004575465",
+      "username": "@stepanyyliem",
+      "name": "stvny",
+      "first_start": "Minggu, 13 Desember 2026 pukul 15.28.14",
+      "last_start": "Minggu, 13 Desember 2026 pukul 15.28.15",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8455771508",
+      "username": "@DENZ_STOREZ",
+      "name": "DenzZx",
+      "first_start": "Minggu, 13 Desember 2026 pukul 15.46.14",
+      "last_start": "Minggu, 13 Desember 2026 pukul 15.49.56",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8446913059",
+      "username": "@SENNNZZY",
+      "name": "SENZY",
+      "first_start": "Minggu, 13 Desember 2026 pukul 15.59.44",
+      "last_start": "Minggu, 13 Desember 2026 pukul 15.59.58",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7147845809",
+      "username": "@lyliacherie",
+      "name": "Lauréline",
+      "first_start": "Minggu, 13 Desember 2026 pukul 16.21.40",
+      "last_start": "Minggu, 13 Desember 2026 pukul 16.21.51",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8967163839",
+      "username": "@vezzforce",
+      "name": "ʋҽȥȥƒσɾϲҽ",
+      "first_start": "Minggu, 13 Desember 2026 pukul 16.31.46",
+      "last_start": "Minggu, 13 Desember 2026 pukul 16.31.46",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8911529777",
+      "username": "@hamstars9",
+      "name": "hamstars",
+      "first_start": "Minggu, 13 Desember 2026 pukul 16.43.42",
+      "last_start": "Minggu, 13 Desember 2026 pukul 16.43.42",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8583422932",
+      "username": "@abcdap",
+      "name": "tama aja deh",
+      "first_start": "Minggu, 13 Desember 2026 pukul 21.39.47",
+      "last_start": "Minggu, 13 Desember 2026 pukul 21.39.58",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9095426878",
+      "username": "@official_coindesk_support3691",
+      "name": "Official CoinDesk Support",
+      "first_start": "Minggu, 13 Desember 2026 pukul 23.24.55",
+      "last_start": "Minggu, 13 Desember 2026 pukul 23.24.55",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6863818449",
+      "username": "@AlwaysGhiff",
+      "name": "⏤͟͟͞͞𝐃𝐂𝐌𝐓 || 𝙰𝚕𝚠𝚊𝚢𝚜𝙶𝚑𝚒𝚏𝚏",
+      "first_start": "Senin, 14 Desember 2026 pukul 08.04.30",
+      "last_start": "Senin, 14 Desember 2026 pukul 08.04.30",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8656605763",
+      "username": "@ditzenv",
+      "name": "𝙳𝙸𝚃𝚉 𝙾𝙵𝙵𝙸𝙲𝙸𝙰𝙻",
+      "first_start": "Senin, 14 Desember 2026 pukul 10.23.50",
+      "last_start": "Selasa, 15 Desember 2026 pukul 23.09.17",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1700928149",
+      "username": "@munbareh",
+      "name": "мunbareh",
+      "first_start": "Senin, 14 Desember 2026 pukul 16.58.22",
+      "last_start": "Senin, 14 Desember 2026 pukul 16.58.23",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6834832649",
+      "username": "@hihuhiuhu",
+      "name": "arga_",
+      "first_start": "Selasa, 15 Desember 2026 pukul 01.22.58",
+      "last_start": "Selasa, 15 Desember 2026 pukul 01.22.58",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7506716491",
+      "username": "@AkuNakImmotal",
+      "name": "神 | i'M Nika | 危険",
+      "first_start": "Selasa, 15 Desember 2026 pukul 06.21.07",
+      "last_start": "Selasa, 15 Desember 2026 pukul 06.21.07",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8062228468",
+      "username": "@foryouidn",
+      "name": "For You",
+      "first_start": "Selasa, 15 Desember 2026 pukul 07.40.29",
+      "last_start": "Selasa, 15 Desember 2026 pukul 07.40.29",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7020568876",
+      "username": "@GadzzModss",
+      "name": "—͟͞͞𝐌𝟓𝐀 || 𝐆𝐀𝐃𝐙𝐙 𝐗 𝐌𝐎𝐃𝐒𝐒 [OPEN NOKOS DI BIO]",
+      "first_start": "Selasa, 15 Desember 2026 pukul 11.49.44",
+      "last_start": "Selasa, 15 Desember 2026 pukul 11.49.45",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "5797429726",
+      "username": "@makkloyatiim",
+      "name": "Vanzz ⍭ #4Tos",
+      "first_start": "Selasa, 15 Desember 2026 pukul 12.12.33",
+      "last_start": "Selasa, 15 Desember 2026 pukul 12.12.34",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "7116592067",
+      "username": "@Aryxwc",
+      "name": "Aryxwc",
+      "first_start": "Selasa, 15 Desember 2026 pukul 17.27.54",
+      "last_start": "Selasa, 15 Desember 2026 pukul 17.27.54",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9077980205",
+      "username": "@zamzimzum10",
+      "name": "𝒁𝑨𝑴𝒁𝑰𝑴𝒁𝑼𝑴",
+      "first_start": "Selasa, 15 Desember 2026 pukul 19.52.21",
+      "last_start": "Selasa, 15 Desember 2026 pukul 20.31.03",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 1797343477534
+    },
+    {
+      "id": "1468063642",
+      "username": "@Darknexxs",
+      "name": "˖⌗Pride | Darknes`s.ん",
+      "first_start": "Selasa, 15 Desember 2026 pukul 21.41.09",
+      "last_start": "Selasa, 15 Desember 2026 pukul 21.41.51",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8851702206",
+      "username": "@TelinaVibe",
+      "name": "『𝑸𝒖𝒆𝒆𝒏』 𝑻𝒆𝒍𝒊𝒏𝒂",
+      "first_start": "Rabu, 16 Desember 2026 pukul 05.37.15",
+      "last_start": "Rabu, 16 Desember 2026 pukul 05.37.15",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8143828288",
+      "username": "@ClipStore1",
+      "name": "Oliver Clip",
+      "first_start": "Rabu, 16 Desember 2026 pukul 11.27.03",
+      "last_start": "Rabu, 16 Desember 2026 pukul 11.27.17",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9281019007",
+      "username": "@XAMInewera",
+      "name": "𓆩 𝐗𝐀𝐌𝐈ɴᴇᴡᴇʀᴀ 𓆪",
+      "first_start": "Rabu, 16 Desember 2026 pukul 11.32.49",
+      "last_start": "Rabu, 16 Desember 2026 pukul 11.32.50",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1132868521",
+      "username": "@exyanz4you",
+      "name": "￴ ￴ ￴ ￴ ￴￴ ￴￴",
+      "first_start": "Rabu, 16 Desember 2026 pukul 14.26.56",
+      "last_start": "Rabu, 16 Desember 2026 pukul 14.27.42",
+      "total_start": 3,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8623480355",
+      "username": "@DANZZ2041",
+      "name": "DANZZ𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭 STORE",
+      "first_start": "Rabu, 16 Desember 2026 pukul 14.53.44",
+      "last_start": "Rabu, 16 Desember 2026 pukul 15.36.40",
+      "total_start": 2,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "6317157631",
+      "username": "@ONIVLANETWORK",
+      "name": "Alvino Jeremy",
+      "first_start": "Rabu, 16 Desember 2026 pukul 16.03.07",
+      "last_start": "Rabu, 16 Desember 2026 pukul 16.03.08",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9115082436",
+      "username": "Tidak ada",
+      "name": "</𝘿𝙄𝙆𝙄 𝙏𝙀𝙈𝙋𝙀𝙎𝙏>",
+      "first_start": "Rabu, 16 Desember 2026 pukul 22.02.39",
+      "last_start": "Rabu, 16 Desember 2026 pukul 22.02.39",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8530467083",
+      "username": "@WanzXXXX",
+      "name": "꧅",
+      "first_start": "Kamis, 17 Desember 2026 pukul 02.30.39",
+      "last_start": "Kamis, 17 Desember 2026 pukul 02.30.39",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1144165121",
+      "username": "@Jrii182",
+      "name": "『JRI』• 𝑴𝒆𝒛𝒛𝒂𝒍𝒖𝒏𝒂",
+      "first_start": "Jumat, 18 Desember 2026 pukul 12.37.17",
+      "last_start": "Jumat, 18 Desember 2026 pukul 12.37.17",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9084629540",
+      "username": "@Fanzzmaklow",
+      "name": "𝕯𝕰𝖁 𝙁𝙖𝙣𝙯 𝙣𝙤𝙩 𝙙𝙚𝙫𝙫",
+      "first_start": "Jumat, 18 Desember 2026 pukul 12.37.17",
+      "last_start": "Jumat, 18 Desember 2026 pukul 12.37.18",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "14168524",
+      "username": "@perrintis",
+      "name": "肖恩·图安·努达 (off pulkam)",
+      "first_start": "Jumat, 18 Desember 2026 pukul 12.37.20",
+      "last_start": "Jumat, 18 Desember 2026 pukul 12.37.20",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -23327,10 +27377,754 @@
       "source": "balance",
       "actor_id": null,
       "at": 1793295767131
+    },
+    {
+      "order_id": "TOP17935040273618445934556",
+      "user_id": "8445934556",
+      "delta": 150000,
+      "before": 5000,
+      "after": 155000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:v2-status",
+      "actor_id": null,
+      "at": 1793504099480
+    },
+    {
+      "order_id": "TOP17935385015317151693492",
+      "user_id": "7151693492",
+      "delta": 15200,
+      "before": 0,
+      "after": 15200,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:v2-status",
+      "actor_id": null,
+      "at": 1793538670324
+    },
+    {
+      "order_id": "PNL17935389154267151693492",
+      "user_id": "7151693492",
+      "delta": -15000,
+      "before": 15200,
+      "after": 200,
+      "reason": "Pembelian Panel Unlimited 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1793538919156
+    },
+    {
+      "order_id": "PPJ17935521800808211665615",
+      "user_id": "8211665615",
+      "delta": -3500,
+      "before": 3500,
+      "after": 0,
+      "reason": "Perpanjang inyourself 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1793552183132
+    },
+    {
+      "order_id": "PNL17937813151728536128053",
+      "user_id": "8536128053",
+      "delta": -2000,
+      "before": 2000,
+      "after": 0,
+      "reason": "Pembelian Panel 1GB 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1793781318137
+    },
+    {
+      "order_id": "TOP17939850891691819122566",
+      "user_id": "1819122566",
+      "delta": 7000,
+      "before": 0,
+      "after": 7000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:v2-status",
+      "actor_id": null,
+      "at": 1793985213856
+    },
+    {
+      "order_id": "PNL17939860598191819122566",
+      "user_id": "1819122566",
+      "delta": -7000,
+      "before": 7000,
+      "after": 0,
+      "reason": "Pembelian Panel Unlimited 7 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1793986062501
+    },
+    {
+      "order_id": "TOP17941206319391861775963",
+      "user_id": "1861775963",
+      "delta": 5000,
+      "before": 0,
+      "after": 5000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:v2-status",
+      "actor_id": null,
+      "at": 1794120759348
+    },
+    {
+      "order_id": "PPJ17941591932721861775963",
+      "user_id": "1861775963",
+      "delta": -2000,
+      "before": 5000,
+      "after": 3000,
+      "reason": "Perpanjang famzz 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1794159195988
+    },
+    {
+      "order_id": "TOP17942088252976550076084",
+      "user_id": "6550076084",
+      "delta": 20000,
+      "before": 0,
+      "after": 20000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:v2-status",
+      "actor_id": null,
+      "at": 1794208956014
+    },
+    {
+      "order_id": "PNL17942093511156550076084",
+      "user_id": "6550076084",
+      "delta": -15000,
+      "before": 20000,
+      "after": 5000,
+      "reason": "Pembelian Panel Unlimited 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1794209355247
+    },
+    {
+      "order_id": "TOP17944534220908317895622",
+      "user_id": "8317895622",
+      "delta": 1000,
+      "before": 200,
+      "after": 1200,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:v2-status",
+      "actor_id": null,
+      "at": 1794453709034
+    },
+    {
+      "order_id": "PNL17944544616778317895622",
+      "user_id": "8317895622",
+      "delta": -1000,
+      "before": 1200,
+      "after": 200,
+      "reason": "Pembelian Panel 3GB 3 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1794454470400
+    },
+    {
+      "order_id": "REFUND-PNL17944544616778317895622",
+      "user_id": "8317895622",
+      "delta": 1000,
+      "before": 200,
+      "after": 1200,
+      "reason": "Refund gagal create Panel 3GB",
+      "kind": "credit",
+      "source": "bot",
+      "actor_id": null,
+      "at": 1794454577433
+    },
+    {
+      "order_id": "PNL17944624013538317895622",
+      "user_id": "8317895622",
+      "delta": -1000,
+      "before": 1200,
+      "after": 200,
+      "reason": "Pembelian Panel 3GB 3 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1794462408452
+    },
+    {
+      "order_id": "TOP17949346249718702307125",
+      "user_id": "8702307125",
+      "delta": 7000,
+      "before": 0,
+      "after": 7000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:v2-status",
+      "actor_id": null,
+      "at": 1794934681440
+    },
+    {
+      "order_id": "PNL17949349024988702307125",
+      "user_id": "8702307125",
+      "delta": -7000,
+      "before": 7000,
+      "after": 0,
+      "reason": "Pembelian Panel Unlimited 7 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1794934905970
+    },
+    {
+      "order_id": "TOP17949898591157836052754",
+      "user_id": "7836052754",
+      "delta": 27000,
+      "before": 0,
+      "after": 27000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:v2-status",
+      "actor_id": null,
+      "at": 1794989913132
+    },
+    {
+      "order_id": "PNL17949901740587836052754",
+      "user_id": "7836052754",
+      "delta": -27000,
+      "before": 27000,
+      "after": 0,
+      "reason": "Pembelian Panel Unlimited 2 Bulan",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1794990177878
+    },
+    {
+      "order_id": "ADMINADD-1795109824156-7533923825-wgkyt",
+      "user_id": "7533923825",
+      "delta": 15000,
+      "before": 0,
+      "after": 15000,
+      "reason": "Add Saldo Owner",
+      "kind": "admin_credit",
+      "source": "owner",
+      "actor_id": "12233551",
+      "at": 1795109824177
+    },
+    {
+      "order_id": "PNL17951116261257533923825",
+      "user_id": "7533923825",
+      "delta": -15000,
+      "before": 15000,
+      "after": 0,
+      "reason": "Pembelian Panel Unlimited 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1795111626332
+    },
+    {
+      "order_id": "TOP17951892099681819122566",
+      "user_id": "1819122566",
+      "delta": 14000,
+      "before": 0,
+      "after": 14000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:v2-status",
+      "actor_id": null,
+      "at": 1795189234690
+    },
+    {
+      "order_id": "PPJ17952395544048445934556",
+      "user_id": "8445934556",
+      "delta": -15000,
+      "before": 155000,
+      "after": 140000,
+      "reason": "Perpanjang utta 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1795239555278
+    },
+    {
+      "order_id": "PNL17952398812408445934556",
+      "user_id": "8445934556",
+      "delta": -15000,
+      "before": 140000,
+      "after": 125000,
+      "reason": "Pembelian Panel Unlimited 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1795239881783
+    },
+    {
+      "order_id": "PPJ17952428554901819122566",
+      "user_id": "1819122566",
+      "delta": -7000,
+      "before": 14000,
+      "after": 7000,
+      "reason": "Perpanjang end 7 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1795242856214
+    },
+    {
+      "order_id": "PNL17952429914281819122566",
+      "user_id": "1819122566",
+      "delta": -7000,
+      "before": 7000,
+      "after": 0,
+      "reason": "Pembelian Panel Unlimited 7 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1795242992346
+    },
+    {
+      "order_id": "PNL17953034240158445934556",
+      "user_id": "8445934556",
+      "delta": -15000,
+      "before": 125000,
+      "after": 110000,
+      "reason": "Pembelian Panel Unlimited 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1795303424637
+    },
+    {
+      "order_id": "PNL17954464965031861775963",
+      "user_id": "1861775963",
+      "delta": -2000,
+      "before": 3000,
+      "after": 1000,
+      "reason": "Pembelian Panel 1GB 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1795446497546
+    },
+    {
+      "order_id": "PNL17957287226901861775963",
+      "user_id": "1861775963",
+      "delta": -800,
+      "before": 1000,
+      "after": 200,
+      "reason": "Pembelian Panel 2GB 3 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1795728724312
+    },
+    {
+      "order_id": "TOP17958429126497873747755",
+      "user_id": "7873747755",
+      "delta": 2000,
+      "before": 0,
+      "after": 2000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:autoorder-v2-paid",
+      "actor_id": null,
+      "at": 1795842967109
+    },
+    {
+      "order_id": "PNL17958432377807873747755",
+      "user_id": "7873747755",
+      "delta": -2000,
+      "before": 2000,
+      "after": 0,
+      "reason": "Pembelian Panel 3GB 7 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1795843239845
+    },
+    {
+      "order_id": "REFUND-PNL17958801847672087471949",
+      "user_id": "2087471949",
+      "delta": 800,
+      "before": 0,
+      "after": 800,
+      "reason": "Refund gagal create Panel 2GB",
+      "kind": "credit",
+      "source": "bot",
+      "actor_id": null,
+      "at": 1795880335381
+    },
+    {
+      "order_id": "PNL17961841137358445934556",
+      "user_id": "8445934556",
+      "delta": -15000,
+      "before": 110000,
+      "after": 95000,
+      "reason": "Pembelian Panel Unlimited 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1796184116795
+    },
+    {
+      "order_id": "TOP17962795163671819122566",
+      "user_id": "1819122566",
+      "delta": 10000,
+      "before": 0,
+      "after": 10000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:autoorder-v2-paid",
+      "actor_id": null,
+      "at": 1796279565455
+    },
+    {
+      "order_id": "PPJ17963155319071819122566",
+      "user_id": "1819122566",
+      "delta": -7000,
+      "before": 10000,
+      "after": 3000,
+      "reason": "Perpanjang meta 7 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1796315535641
+    },
+    {
+      "order_id": "PNL17963604137418445934556",
+      "user_id": "8445934556",
+      "delta": -15000,
+      "before": 95000,
+      "after": 80000,
+      "reason": "Pembelian Panel Unlimited 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1796360417605
+    },
+    {
+      "order_id": "TOP17963778889101819122566",
+      "user_id": "1819122566",
+      "delta": 8000,
+      "before": 3000,
+      "after": 11000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:autoorder-v2-paid",
+      "actor_id": null,
+      "at": 1796377989799
+    },
+    {
+      "order_id": "PPJ17963781486181819122566",
+      "user_id": "1819122566",
+      "delta": -7000,
+      "before": 11000,
+      "after": 4000,
+      "reason": "Perpanjang perexgank 7 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1796378151528
+    },
+    {
+      "order_id": "TOP17964108129001819122566",
+      "user_id": "1819122566",
+      "delta": 3000,
+      "before": 4000,
+      "after": 7000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:autoorder-v2-paid",
+      "actor_id": null,
+      "at": 1796410897770
+    },
+    {
+      "order_id": "PPJ17964112252391819122566",
+      "user_id": "1819122566",
+      "delta": -7000,
+      "before": 7000,
+      "after": 0,
+      "reason": "Perpanjang end 7 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1796411228297
+    },
+    {
+      "order_id": "TOP17964643226068138178775",
+      "user_id": "8138178775",
+      "delta": 3000,
+      "before": 0,
+      "after": 3000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:autoorder-v2-paid",
+      "actor_id": null,
+      "at": 1796464452911
+    },
+    {
+      "order_id": "PNL17964647325038138178775",
+      "user_id": "8138178775",
+      "delta": -2000,
+      "before": 3000,
+      "after": 1000,
+      "reason": "Pembelian Panel 3GB 7 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1796464736622
+    },
+    {
+      "order_id": "TOP17964708033017873747755",
+      "user_id": "7873747755",
+      "delta": 3000,
+      "before": 0,
+      "after": 3000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:autoorder-v2-paid",
+      "actor_id": null,
+      "at": 1796470923574
+    },
+    {
+      "order_id": "PNL17964720171427873747755",
+      "user_id": "7873747755",
+      "delta": -2000,
+      "before": 3000,
+      "after": 1000,
+      "reason": "Pembelian Panel 1GB 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1796472021978
+    },
+    {
+      "order_id": "TOP17966638259121861775963",
+      "user_id": "1861775963",
+      "delta": 5000,
+      "before": 200,
+      "after": 5200,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:autoorder-v2-paid",
+      "actor_id": null,
+      "at": 1796663899889
+    },
+    {
+      "order_id": "PNL17967427652461861775963",
+      "user_id": "1861775963",
+      "delta": -3000,
+      "before": 5200,
+      "after": 2200,
+      "reason": "Pembelian Panel 2GB 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1796742769391
+    },
+    {
+      "order_id": "TOP17969055369447152254387",
+      "user_id": "7152254387",
+      "delta": 5000,
+      "before": 0,
+      "after": 5000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:autoorder-v2-paid",
+      "actor_id": null,
+      "at": 1796905633283
+    },
+    {
+      "order_id": "PNL17969059620757152254387",
+      "user_id": "7152254387",
+      "delta": -5000,
+      "before": 5000,
+      "after": 0,
+      "reason": "Pembelian Panel 4GB 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1796905967628
+    },
+    {
+      "order_id": "REFUND-PNL17969141434068966733694",
+      "user_id": "8966733694",
+      "delta": 500,
+      "before": 0,
+      "after": 500,
+      "reason": "Refund gagal create Panel 1GB",
+      "kind": "credit",
+      "source": "bot",
+      "actor_id": null,
+      "at": 1796914392379
+    },
+    {
+      "order_id": "PNL17969145360468966733694",
+      "user_id": "8966733694",
+      "delta": -500,
+      "before": 500,
+      "after": 0,
+      "reason": "Pembelian Panel 1GB 3 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1796914542587
+    },
+    {
+      "order_id": "PNL17969663035128445934556",
+      "user_id": "8445934556",
+      "delta": -15000,
+      "before": 80000,
+      "after": 65000,
+      "reason": "Pembelian Panel Unlimited 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1796966308131
+    },
+    {
+      "order_id": "TOP17969698317827873747755",
+      "user_id": "7873747755",
+      "delta": 2500,
+      "before": 1000,
+      "after": 3500,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:autoorder-v2-paid",
+      "actor_id": null,
+      "at": 1796969896069
+    },
+    {
+      "order_id": "PNL17969702794427873747755",
+      "user_id": "7873747755",
+      "delta": -3000,
+      "before": 3500,
+      "after": 500,
+      "reason": "Pembelian Panel 4GB 7 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1796970283397
+    },
+    {
+      "order_id": "TOP17969717150171819122566",
+      "user_id": "1819122566",
+      "delta": 15000,
+      "before": 0,
+      "after": 15000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:autoorder-v2-paid",
+      "actor_id": null,
+      "at": 1796971833420
+    },
+    {
+      "order_id": "PPJ17969737135561819122566",
+      "user_id": "1819122566",
+      "delta": -7000,
+      "before": 15000,
+      "after": 8000,
+      "reason": "Perpanjang meta 7 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1796973718896
+    },
+    {
+      "order_id": "PPJ17970044760101819122566",
+      "user_id": "1819122566",
+      "delta": -7000,
+      "before": 8000,
+      "after": 1000,
+      "reason": "Perpanjang perexgank 7 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1797004484553
+    },
+    {
+      "order_id": "TOP17970223065491499054414",
+      "user_id": "1499054414",
+      "delta": 1000,
+      "before": 0,
+      "after": 1000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:autoorder-v2-paid",
+      "actor_id": null,
+      "at": 1797022366582
+    },
+    {
+      "order_id": "TOP17970228455331499054414",
+      "user_id": "1499054414",
+      "delta": 1000,
+      "before": 1000,
+      "after": 2000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:autoorder-v2-paid",
+      "actor_id": null,
+      "at": 1797023003650
+    },
+    {
+      "order_id": "PNL17970232724691499054414",
+      "user_id": "1499054414",
+      "delta": -2000,
+      "before": 2000,
+      "after": 0,
+      "reason": "Pembelian Panel 1GB 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1797023276439
+    },
+    {
+      "order_id": "TOP17973415941719077980205",
+      "user_id": "9077980205",
+      "delta": 3000,
+      "before": 0,
+      "after": 3000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:autoorder-v2-paid",
+      "actor_id": null,
+      "at": 1797341815147
+    },
+    {
+      "order_id": "PNL17973434729419077980205",
+      "user_id": "9077980205",
+      "delta": -3000,
+      "before": 3000,
+      "after": 0,
+      "reason": "Pembelian Panel 2GB 30 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1797343477534
+    },
+    {
+      "order_id": "REFUND-PNL17974167311598829210672",
+      "user_id": "8829210672",
+      "delta": 15000,
+      "before": 0,
+      "after": 15000,
+      "reason": "Refund gagal create Panel Unlimited",
+      "kind": "credit",
+      "source": "bot",
+      "actor_id": null,
+      "at": 1797416986914
     }
   ],
-  "total_start": 5621,
-  "total_users": 2267,
+  "total_start": 6250,
+  "total_users": 2672,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
