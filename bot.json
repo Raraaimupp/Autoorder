@@ -26829,6 +26829,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8789130316",
+      "username": "@makloceIsi",
+      "name": "𝐗𝐕𝐏 || † 𝗕α𝗿𝗿𝗹𝗲𝘃𝘆𝘆 ϟ 𝐏𝐑!𝐌𝟑͟͟͞͞⏤ ♞",
+      "first_start": "Jumat, 18 Desember 2026 pukul 21.00.10",
+      "last_start": "Jumat, 18 Desember 2026 pukul 21.00.10",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28294,7 +28304,7 @@
     }
   ],
   "total_start": 6268,
-  "total_users": 2683,
+  "total_users": 2684,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
