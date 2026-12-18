@@ -26759,6 +26759,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "1766452100",
+      "username": "@Zuenzz",
+      "name": "⋆𝙕𝙐𝙀𝙉𝙕𝙕 || 𝐂𝐒.𝐂𝐔𝐀𝐍⛦",
+      "first_start": "Jumat, 18 Desember 2026 pukul 20.17.43",
+      "last_start": "Jumat, 18 Desember 2026 pukul 20.17.43",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28224,7 +28234,7 @@
     }
   ],
   "total_start": 6264,
-  "total_users": 2676,
+  "total_users": 2677,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
