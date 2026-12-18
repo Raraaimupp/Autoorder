@@ -26779,6 +26779,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "1905756833",
+      "username": "@AveraIT",
+      "name": "𝙰𝚟𝚎𝚛𝚊../𝙸𝚃",
+      "first_start": "Jumat, 18 Desember 2026 pukul 20.21.30",
+      "last_start": "Jumat, 18 Desember 2026 pukul 20.21.30",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28244,7 +28254,7 @@
     }
   ],
   "total_start": 6264,
-  "total_users": 2678,
+  "total_users": 2679,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
