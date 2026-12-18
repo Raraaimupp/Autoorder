@@ -26719,6 +26719,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8352067521",
+      "username": "@lorennocounter",
+      "name": "Loren(reseller youdo)",
+      "first_start": "Jumat, 18 Desember 2026 pukul 19.05.56",
+      "last_start": "Jumat, 18 Desember 2026 pukul 19.05.57",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28183,8 +28193,8 @@
       "at": 1797581567109
     }
   ],
-  "total_start": 6262,
-  "total_users": 2672,
+  "total_start": 6263,
+  "total_users": 2673,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
