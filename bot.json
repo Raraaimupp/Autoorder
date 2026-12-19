@@ -27079,6 +27079,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "2053170293",
+      "username": "@Kenzzke2",
+      "name": "𝙺𝚎𝚗𝚣𝚣 ( 𝙺𝙷𝚄𝚂𝚄𝚂 𝚃𝚁𝙰𝙽𝚂𝙰𝙺𝚂𝙸)",
+      "first_start": "Minggu, 20 Desember 2026 pukul 00.52.14",
+      "last_start": "Minggu, 20 Desember 2026 pukul 00.52.14",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28544,7 +28554,7 @@
     }
   ],
   "total_start": 6284,
-  "total_users": 2708,
+  "total_users": 2709,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
