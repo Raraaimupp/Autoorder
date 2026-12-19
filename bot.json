@@ -26939,6 +26939,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "7690095397",
+      "username": "@donocius",
+      "name": "k4tew",
+      "first_start": "Sabtu, 19 Desember 2026 pukul 10.11.04",
+      "last_start": "Sabtu, 19 Desember 2026 pukul 10.11.04",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28404,7 +28414,7 @@
     }
   ],
   "total_start": 6274,
-  "total_users": 2694,
+  "total_users": 2695,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
