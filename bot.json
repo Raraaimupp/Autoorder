@@ -26999,6 +26999,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "9197188179",
+      "username": "@Official_zepelionXD",
+      "name": "𝙕𝙚𝙥𝙚𝙡𝙞𝙤𝙣 𝕡𝕣𝕚𝕞𝕖 Vault•¿🎭",
+      "first_start": "Sabtu, 19 Desember 2026 pukul 15.12.15",
+      "last_start": "Sabtu, 19 Desember 2026 pukul 15.12.16",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28463,8 +28473,8 @@
       "at": 1797581567109
     }
   ],
-  "total_start": 6279,
-  "total_users": 2700,
+  "total_start": 6280,
+  "total_users": 2701,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
