@@ -27099,6 +27099,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8205651337",
+      "username": "@alwaysluvy",
+      "name": "#67 χ #XOXO! χ #4Tos ╋ 🦋 ᴀʟᴡᴀʏs ʟᴜᴠʏ 𝐍𝐚𝐤𝐚𝐠𝐚𝐰𝐚 χ #𝐊!𝐨𝐦𝐚 χ #𝘊𝘢𝘳𝘥𝘦́𝘯𝘢𝘻",
+      "first_start": "Minggu, 20 Desember 2026 pukul 02.56.30",
+      "last_start": "Minggu, 20 Desember 2026 pukul 02.56.30",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28588,7 +28598,7 @@
     }
   ],
   "total_start": 6285,
-  "total_users": 2710,
+  "total_users": 2711,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
