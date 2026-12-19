@@ -12507,8 +12507,8 @@
       "first_start": "Selasa, 2 Juni 2026 pukul 19.43.48",
       "last_start": "Sabtu, 19 September 2026 pukul 22.13.14",
       "total_start": 8,
-      "balance": 1000,
-      "balance_updated_at": 1797004484553
+      "balance": 11000,
+      "balance_updated_at": 1797705831805
     },
     {
       "id": "8123062489",
@@ -28561,6 +28561,18 @@
       "source": "balance",
       "actor_id": null,
       "at": 1797581567109
+    },
+    {
+      "order_id": "TOP17977057744221819122566",
+      "user_id": "1819122566",
+      "delta": 10000,
+      "before": 1000,
+      "after": 11000,
+      "reason": "Top Up QRIS",
+      "kind": "topup",
+      "source": "poll:autoorder-v2-paid",
+      "actor_id": null,
+      "at": 1797705831805
     }
   ],
   "total_start": 6285,
