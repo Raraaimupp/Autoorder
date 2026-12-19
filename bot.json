@@ -27059,6 +27059,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8706087964",
+      "username": "@JarzNotDev",
+      "name": "𓂀𝙅𝘼𝙍𝙕𝙕¡〆𝘿' 𝙇𝙪𝙘𝙖̀ 𓇢𓆸 𝟏𝟗𝟒𝟓 ™",
+      "first_start": "Sabtu, 19 Desember 2026 pukul 21.50.10",
+      "last_start": "Sabtu, 19 Desember 2026 pukul 21.50.10",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28524,7 +28534,7 @@
     }
   ],
   "total_start": 6282,
-  "total_users": 2706,
+  "total_users": 2707,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
