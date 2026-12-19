@@ -27049,6 +27049,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8668939821",
+      "username": "@finzzh",
+      "name": "𓇢𓆸†f̷̷̷i̷̷̷n̷̷̷z̷̷̷†̷̷̷6̷̷̷6̷̷̷6̷̷̷†̷̷̷(⩇⩇:⩇⩇)",
+      "first_start": "Sabtu, 19 Desember 2026 pukul 21.49.37",
+      "last_start": "Sabtu, 19 Desember 2026 pukul 21.49.37",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28514,7 +28524,7 @@
     }
   ],
   "total_start": 6282,
-  "total_users": 2705,
+  "total_users": 2706,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
