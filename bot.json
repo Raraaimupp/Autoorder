@@ -27109,6 +27109,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "6822890199",
+      "username": "@HJO249",
+      "name": "𝐇𝐉𝐎",
+      "first_start": "Minggu, 20 Desember 2026 pukul 04.21.24",
+      "last_start": "Minggu, 20 Desember 2026 pukul 04.21.25",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28597,8 +28607,8 @@
       "at": 1797706046670
     }
   ],
-  "total_start": 6285,
-  "total_users": 2711,
+  "total_start": 6286,
+  "total_users": 2712,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
