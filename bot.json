@@ -26969,6 +26969,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8727875128",
+      "username": "@Kairizenn",
+      "name": "𝕬𝖉𝖒𝖎𝖓 𝖊𝖒𝖕𝖎𝖗𝖊",
+      "first_start": "Sabtu, 19 Desember 2026 pukul 12.09.19",
+      "last_start": "Sabtu, 19 Desember 2026 pukul 12.09.20",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28433,8 +28443,8 @@
       "at": 1797581567109
     }
   ],
-  "total_start": 6277,
-  "total_users": 2697,
+  "total_start": 6278,
+  "total_users": 2698,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
