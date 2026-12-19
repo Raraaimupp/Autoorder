@@ -27029,6 +27029,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "1517147950",
+      "username": "@Yogazz4",
+      "name": "Yogazz ( Open ubot, panel, apk bug ) | 𝗕𝗢𝗡𝗧𝗘𝗡 卍 𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭",
+      "first_start": "Sabtu, 19 Desember 2026 pukul 19.01.01",
+      "last_start": "Sabtu, 19 Desember 2026 pukul 19.01.02",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28493,8 +28503,8 @@
       "at": 1797581567109
     }
   ],
-  "total_start": 6280,
-  "total_users": 2703,
+  "total_start": 6281,
+  "total_users": 2704,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
