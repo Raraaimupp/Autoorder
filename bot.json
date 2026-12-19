@@ -27009,6 +27009,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8860906405",
+      "username": "@Dimzxy",
+      "name": "𝗗𝗶𝗺𝘇𝘅𝘆` Gelok",
+      "first_start": "Sabtu, 19 Desember 2026 pukul 16.16.59",
+      "last_start": "Sabtu, 19 Desember 2026 pukul 16.16.59",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28474,7 +28484,7 @@
     }
   ],
   "total_start": 6280,
-  "total_users": 2701,
+  "total_users": 2702,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
