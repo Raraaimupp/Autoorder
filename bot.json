@@ -26979,6 +26979,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "1217239682",
+      "username": "@Top_criminall",
+      "name": "— 𝐂͠𝐡𝐚̋͢𝐫𝐥è𝐬 ✘ 𝟏𝟗𝟒𝟓 ん.",
+      "first_start": "Sabtu, 19 Desember 2026 pukul 14.18.44",
+      "last_start": "Sabtu, 19 Desember 2026 pukul 14.18.44",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28444,7 +28454,7 @@
     }
   ],
   "total_start": 6278,
-  "total_users": 2698,
+  "total_users": 2699,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
