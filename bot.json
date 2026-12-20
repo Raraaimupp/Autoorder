@@ -27179,6 +27179,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8517527613",
+      "username": "@Akliofc",
+      "name": "開発者𝗔𝗸𝗹𝗶𝗫𝗗 | 𝗞!𝗼𝗺𝗮私の",
+      "first_start": "Minggu, 20 Desember 2026 pukul 12.53.55",
+      "last_start": "Minggu, 20 Desember 2026 pukul 12.53.57",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28679,8 +28689,8 @@
       "at": 1797742672064
     }
   ],
-  "total_start": 6291,
-  "total_users": 2718,
+  "total_start": 6292,
+  "total_users": 2719,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
