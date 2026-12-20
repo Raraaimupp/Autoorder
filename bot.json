@@ -12507,8 +12507,8 @@
       "first_start": "Selasa, 2 Juni 2026 pukul 19.43.48",
       "last_start": "Sabtu, 19 September 2026 pukul 22.13.14",
       "total_start": 8,
-      "balance": 0,
-      "balance_updated_at": 1797776034327
+      "balance": 7000,
+      "balance_updated_at": 1797779018822
     },
     {
       "id": "8123062489",
@@ -28809,6 +28809,18 @@
       "source": "balance",
       "actor_id": null,
       "at": 1797776034327
+    },
+    {
+      "order_id": "REFUND-PNL17977760332471819122566",
+      "user_id": "1819122566",
+      "delta": 7000,
+      "before": 0,
+      "after": 7000,
+      "reason": "Refund pembatalan sebelum provisioning",
+      "kind": "credit",
+      "source": "bot",
+      "actor_id": null,
+      "at": 1797779018822
     }
   ],
   "total_start": 6302,
