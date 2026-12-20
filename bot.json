@@ -27319,6 +27319,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8857468647",
+      "username": "@Official_CoinDesk_Support083",
+      "name": "Support CoinDesk Service",
+      "first_start": "Senin, 21 Desember 2026 pukul 05.57.35",
+      "last_start": "Senin, 21 Desember 2026 pukul 05.57.38",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28844,7 +28854,7 @@
     }
   ],
   "total_start": 6304,
-  "total_users": 2732,
+  "total_users": 2733,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
