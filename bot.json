@@ -27229,6 +27229,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "9196412596",
+      "username": "@acchardo",
+      "name": "Danzz",
+      "first_start": "Minggu, 20 Desember 2026 pukul 17.25.46",
+      "last_start": "Minggu, 20 Desember 2026 pukul 17.25.47",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28729,8 +28739,8 @@
       "at": 1797742672064
     }
   ],
-  "total_start": 6294,
-  "total_users": 2723,
+  "total_start": 6295,
+  "total_users": 2724,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
