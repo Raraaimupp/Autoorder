@@ -27149,6 +27149,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8993236529",
+      "username": "@vulntax04",
+      "name": "SeanW / Vulntax04",
+      "first_start": "Minggu, 20 Desember 2026 pukul 11.56.00",
+      "last_start": "Minggu, 20 Desember 2026 pukul 11.56.01",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28637,8 +28647,8 @@
       "at": 1797706046670
     }
   ],
-  "total_start": 6287,
-  "total_users": 2715,
+  "total_start": 6288,
+  "total_users": 2716,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
