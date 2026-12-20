@@ -27269,6 +27269,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "1301684067",
+      "username": "@tuyulscnd888",
+      "name": "𝑻𝒖𝒚𝒖𝒍𝑺𝒄𝒏𝒅⁸⁸⁸×͜×",
+      "first_start": "Minggu, 20 Desember 2026 pukul 20.06.14",
+      "last_start": "Minggu, 20 Desember 2026 pukul 20.06.15",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28769,8 +28779,8 @@
       "at": 1797742672064
     }
   ],
-  "total_start": 6298,
-  "total_users": 2727,
+  "total_start": 6299,
+  "total_users": 2728,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
