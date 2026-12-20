@@ -27159,6 +27159,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "1466952276",
+      "username": "@Xintzc",
+      "name": "⏤͟͟͞͞ 𝙀𝙦𝙛𝙤𝙧𝙚𝙘𝙖𝙨𝙩 𝙇𝙚𝙚 √ </> 𝙓𝙞𝙣𝙩𝙯 #𝟓𝟎𝟏",
+      "first_start": "Minggu, 20 Desember 2026 pukul 12.42.41",
+      "last_start": "Minggu, 20 Desember 2026 pukul 12.42.42",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28659,8 +28669,8 @@
       "at": 1797742672064
     }
   ],
-  "total_start": 6290,
-  "total_users": 2716,
+  "total_start": 6291,
+  "total_users": 2717,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
