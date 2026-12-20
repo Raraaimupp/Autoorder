@@ -27279,6 +27279,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8855127736",
+      "username": "@Zekaxzz_protex",
+      "name": "𝒁𝑬𝑲𝑨𝑿𝒁𝒁 𝑷𝑹𝑶𝑻𝑬𝑿﷽˗ˋˏ♡ˎˊ˗²²",
+      "first_start": "Minggu, 20 Desember 2026 pukul 20.08.15",
+      "last_start": "Minggu, 20 Desember 2026 pukul 20.08.16",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28779,8 +28789,8 @@
       "at": 1797742672064
     }
   ],
-  "total_start": 6299,
-  "total_users": 2728,
+  "total_start": 6300,
+  "total_users": 2729,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
