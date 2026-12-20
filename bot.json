@@ -27139,6 +27139,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "7723297811",
+      "username": "@vzentryy",
+      "name": "𝘵𝘢𝘯𝘯❖",
+      "first_start": "Minggu, 20 Desember 2026 pukul 09.19.17",
+      "last_start": "Minggu, 20 Desember 2026 pukul 09.19.17",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28628,7 +28638,7 @@
     }
   ],
   "total_start": 6286,
-  "total_users": 2714,
+  "total_users": 2715,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
