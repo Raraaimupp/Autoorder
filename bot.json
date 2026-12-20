@@ -27169,6 +27169,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "9249949128",
+      "username": "@ajangwok",
+      "name": "𝘿' 𝙇𝙪𝙘𝙖̀ 𓇢𓆸 Ajang | 𝗕𝗢𝗡𝗧𝗘𝗡 卍 𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭",
+      "first_start": "Minggu, 20 Desember 2026 pukul 12.46.50",
+      "last_start": "Minggu, 20 Desember 2026 pukul 12.46.50",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28670,7 +28680,7 @@
     }
   ],
   "total_start": 6291,
-  "total_users": 2717,
+  "total_users": 2718,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
