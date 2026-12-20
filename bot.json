@@ -27189,6 +27189,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "9156969714",
+      "username": "@Dafztraa",
+      "name": "𝙆𝙞𝙣𝙜𝙯 𝘿𝙖𝙛𝙯𝙯",
+      "first_start": "Minggu, 20 Desember 2026 pukul 13.05.03",
+      "last_start": "Minggu, 20 Desember 2026 pukul 13.05.05",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28689,8 +28699,8 @@
       "at": 1797742672064
     }
   ],
-  "total_start": 6292,
-  "total_users": 2719,
+  "total_start": 6293,
+  "total_users": 2720,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
