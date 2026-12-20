@@ -27249,6 +27249,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "9288356078",
+      "username": "Tidak ada",
+      "name": "Rega Semi",
+      "first_start": "Minggu, 20 Desember 2026 pukul 19.00.06",
+      "last_start": "Minggu, 20 Desember 2026 pukul 19.00.07",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28749,8 +28759,8 @@
       "at": 1797742672064
     }
   ],
-  "total_start": 6296,
-  "total_users": 2725,
+  "total_start": 6297,
+  "total_users": 2726,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
