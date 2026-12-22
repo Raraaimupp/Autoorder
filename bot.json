@@ -27409,6 +27409,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "6707909830",
+      "username": "@Rapzs1",
+      "name": "Rapzs [ PHP KGK USAH CHAT!! ]",
+      "first_start": "Rabu, 23 Desember 2026 pukul 05.41.13",
+      "last_start": "Rabu, 23 Desember 2026 pukul 05.41.14",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28945,8 +28955,8 @@
       "at": 1797959075079
     }
   ],
-  "total_start": 6305,
-  "total_users": 2741,
+  "total_start": 6306,
+  "total_users": 2742,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
