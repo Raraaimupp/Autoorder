@@ -15658,7 +15658,7 @@
       "last_start": "Selasa, 22 September 2026 pukul 18.22.19",
       "total_start": 71,
       "balance": 99999999999999,
-      "balance_updated_at": 1797581567109
+      "balance_updated_at": 1797959075079
     },
     {
       "id": "1461504417",
@@ -27329,6 +27329,86 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "9093739058",
+      "username": "@memekbapakluwhpecahh",
+      "name": "𝗫𝗩 - 𝘃𝗲𝗹𝗹'𝗼𝘆𝗮𝘀𝘂𝗺𝗶",
+      "first_start": "Selasa, 22 Desember 2026 pukul 23.55.04",
+      "last_start": "Selasa, 22 Desember 2026 pukul 23.55.12",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9226619314",
+      "username": "@Stevenodela",
+      "name": "Steven Nodela",
+      "first_start": "Selasa, 22 Desember 2026 pukul 23.55.15",
+      "last_start": "Selasa, 22 Desember 2026 pukul 23.55.15",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8941022262",
+      "username": "@THETSRAWIN",
+      "name": "❄️AKUN TERHAPUS",
+      "first_start": "Selasa, 22 Desember 2026 pukul 23.55.16",
+      "last_start": "Selasa, 22 Desember 2026 pukul 23.55.16",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9255321607",
+      "username": "@a_i_u_e_o0",
+      "name": "ꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾꦾ",
+      "first_start": "Selasa, 22 Desember 2026 pukul 23.55.16",
+      "last_start": "Selasa, 22 Desember 2026 pukul 23.55.16",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1040977507",
+      "username": "@Cut4nnArab",
+      "name": "𝗖𝘂𝘁𝟰𝗻𝗻 𝗜𝘀 𝗛𝗲𝗿𝗲.¡𝗻 𖣂",
+      "first_start": "Selasa, 22 Desember 2026 pukul 23.55.16",
+      "last_start": "Selasa, 22 Desember 2026 pukul 23.55.16",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8855237315",
+      "username": "@Tonzky1",
+      "name": "Tonz #4ZRA",
+      "first_start": "Selasa, 22 Desember 2026 pukul 23.55.16",
+      "last_start": "Selasa, 22 Desember 2026 pukul 23.55.16",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "1153076773",
+      "username": "@FoxxenSSS",
+      "name": "ᯓ𝗙𝗼𝘅𝘅𝗲𝗻 (⩇⩇:⩇⩇)",
+      "first_start": "Selasa, 22 Desember 2026 pukul 23.55.16",
+      "last_start": "Selasa, 22 Desember 2026 pukul 23.55.16",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "8721959497",
+      "username": "@BarsBoyss",
+      "name": "『 𝘿𝙀𝘼𝙏𝙃𝙎𝙏𝙍𝙄𝙆𝙀",
+      "first_start": "Selasa, 22 Desember 2026 pukul 23.55.16",
+      "last_start": "Selasa, 22 Desember 2026 pukul 23.55.16",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28851,10 +28931,22 @@
       "source": "bot",
       "actor_id": null,
       "at": 1797779018822
+    },
+    {
+      "order_id": "PNL179795907480912233551",
+      "user_id": "12233551",
+      "delta": -500,
+      "before": 100000000000499,
+      "after": 99999999999999,
+      "reason": "Pembelian Panel 1GB 3 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1797959075079
     }
   ],
   "total_start": 6304,
-  "total_users": 2733,
+  "total_users": 2741,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
