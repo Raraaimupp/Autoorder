@@ -27579,6 +27579,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8967687288",
+      "username": "@Makbapaklumokad",
+      "name": "ᯓ𝑲𝑨𝑳𝒁 乂 𝑴𝒐𝑫𝒛 ✶",
+      "first_start": "Rabu, 23 Desember 2026 pukul 16.57.34",
+      "last_start": "Rabu, 23 Desember 2026 pukul 16.57.35",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29151,8 +29161,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6316,
-  "total_users": 2758,
+  "total_start": 6317,
+  "total_users": 2759,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
