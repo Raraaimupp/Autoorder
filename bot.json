@@ -27519,6 +27519,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "7418010435",
+      "username": "@Alzidane08",
+      "name": "Z I D A N E",
+      "first_start": "Rabu, 23 Desember 2026 pukul 16.26.17",
+      "last_start": "Rabu, 23 Desember 2026 pukul 16.26.17",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29092,7 +29102,7 @@
     }
   ],
   "total_start": 6312,
-  "total_users": 2752,
+  "total_users": 2753,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
