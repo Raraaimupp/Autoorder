@@ -27689,6 +27689,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "6524985497",
+      "username": "Tidak ada",
+      "name": "Irja Dz",
+      "first_start": "Rabu, 23 Desember 2026 pukul 21.18.14",
+      "last_start": "Rabu, 23 Desember 2026 pukul 21.18.15",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29261,8 +29271,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6329,
-  "total_users": 2769,
+  "total_start": 6330,
+  "total_users": 2770,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
