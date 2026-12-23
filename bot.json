@@ -15657,8 +15657,8 @@
       "first_start": "Kamis, 30 Juli 2026 pukul 20.42.35",
       "last_start": "Selasa, 22 September 2026 pukul 18.22.19",
       "total_start": 71,
-      "balance": 99999999999999,
-      "balance_updated_at": 1797959075079
+      "balance": 99999999992999,
+      "balance_updated_at": 1797993642591
     },
     {
       "id": "1461504417",
@@ -28983,6 +28983,18 @@
       "source": "balance",
       "actor_id": null,
       "at": 1797959075079
+    },
+    {
+      "order_id": "PNL179799364220212233551",
+      "user_id": "12233551",
+      "delta": -7000,
+      "before": 99999999999999,
+      "after": 99999999992999,
+      "reason": "Pembelian Panel Unlimited 20 Hari",
+      "kind": "purchase",
+      "source": "balance",
+      "actor_id": null,
+      "at": 1797993642591
     }
   ],
   "total_start": 6308,
