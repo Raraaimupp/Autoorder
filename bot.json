@@ -27429,6 +27429,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "1497455393",
+      "username": "@DiyyOfficial",
+      "name": "𝐃𝐈𝐘𝐘",
+      "first_start": "Rabu, 23 Desember 2026 pukul 08.04.21",
+      "last_start": "Rabu, 23 Desember 2026 pukul 08.04.21",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -28966,7 +28976,7 @@
     }
   ],
   "total_start": 6306,
-  "total_users": 2743,
+  "total_users": 2744,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
