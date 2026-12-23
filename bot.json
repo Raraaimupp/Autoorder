@@ -27489,6 +27489,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "1973460361",
+      "username": "@raydennox",
+      "name": "./𝐑𝐚𝐲𝐝𝐞𝐧 𝑵𝑶𝑿𝑻𝑼𝑹𝑵𝑨 ཧོ",
+      "first_start": "Rabu, 23 Desember 2026 pukul 16.18.00",
+      "last_start": "Rabu, 23 Desember 2026 pukul 16.18.00",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29062,7 +29072,7 @@
     }
   ],
   "total_start": 6310,
-  "total_users": 2749,
+  "total_users": 2750,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
