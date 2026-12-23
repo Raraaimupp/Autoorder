@@ -27679,6 +27679,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8557430866",
+      "username": "@beachtenX2",
+      "name": "kellz",
+      "first_start": "Rabu, 23 Desember 2026 pukul 20.50.36",
+      "last_start": "Rabu, 23 Desember 2026 pukul 20.50.36",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29251,8 +29261,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6328,
-  "total_users": 2768,
+  "total_start": 6329,
+  "total_users": 2769,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
