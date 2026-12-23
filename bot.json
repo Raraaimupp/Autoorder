@@ -27789,6 +27789,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "9038030244",
+      "username": "@Epepolddcuy",
+      "name": "𝕿𝖊𝖉𝖞𝖌𝖆𝖓𝖙𝖊𝖓𝖌",
+      "first_start": "Kamis, 24 Desember 2026 pukul 06.13.15",
+      "last_start": "Kamis, 24 Desember 2026 pukul 06.13.16",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29361,8 +29371,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6337,
-  "total_users": 2779,
+  "total_start": 6338,
+  "total_users": 2780,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
