@@ -27589,6 +27589,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8736127958",
+      "username": "@zeolien",
+      "name": "zeolien",
+      "first_start": "Rabu, 23 Desember 2026 pukul 17.03.43",
+      "last_start": "Rabu, 23 Desember 2026 pukul 17.03.44",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29161,8 +29171,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6317,
-  "total_users": 2759,
+  "total_start": 6318,
+  "total_users": 2760,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
