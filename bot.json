@@ -27629,6 +27629,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8516542149",
+      "username": "@Kevinstorr",
+      "name": "Kevin",
+      "first_start": "Rabu, 23 Desember 2026 pukul 17.43.17",
+      "last_start": "Rabu, 23 Desember 2026 pukul 17.43.18",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29201,8 +29211,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6321,
-  "total_users": 2763,
+  "total_start": 6322,
+  "total_users": 2764,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
