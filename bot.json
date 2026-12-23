@@ -27459,6 +27459,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "9010655263",
+      "username": "@Fizz_15",
+      "name": "Mr.Hafiz",
+      "first_start": "Rabu, 23 Desember 2026 pukul 12.08.39",
+      "last_start": "Rabu, 23 Desember 2026 pukul 12.08.39",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29032,7 +29042,7 @@
     }
   ],
   "total_start": 6308,
-  "total_users": 2746,
+  "total_users": 2747,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
