@@ -27739,6 +27739,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "7925086408",
+      "username": "@pexnotdev",
+      "name": "𝐇𝐀𝐑𝐔𝐂𝐇𝐈𝐘𝐎 † ᩏꫀ᥊ᥡ ꪗꫀᥒ᥊᥊ #𝐋𝐙𝐕",
+      "first_start": "Rabu, 23 Desember 2026 pukul 22.37.21",
+      "last_start": "Rabu, 23 Desember 2026 pukul 22.37.22",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29311,8 +29321,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6333,
-  "total_users": 2774,
+  "total_start": 6334,
+  "total_users": 2775,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
