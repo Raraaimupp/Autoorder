@@ -27609,6 +27609,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8107251333",
+      "username": "@zamszfx",
+      "name": "ᯓ 𝑍𝒂𝒎𝒔𝒛𝒇𝒙 ˣ 𝘿' 𝙇𝙪𝙘𝙖̀ 𓇢𓆸",
+      "first_start": "Rabu, 23 Desember 2026 pukul 17.28.24",
+      "last_start": "Rabu, 23 Desember 2026 pukul 17.28.24",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29181,8 +29191,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6319,
-  "total_users": 2761,
+  "total_start": 6320,
+  "total_users": 2762,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
