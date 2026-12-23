@@ -27539,6 +27539,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "6149774755",
+      "username": "@Juansenaa",
+      "name": "Juan",
+      "first_start": "Rabu, 23 Desember 2026 pukul 16.33.53",
+      "last_start": "Rabu, 23 Desember 2026 pukul 16.33.53",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29111,8 +29121,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6313,
-  "total_users": 2754,
+  "total_start": 6314,
+  "total_users": 2755,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
