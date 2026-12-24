@@ -27829,6 +27829,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8842981102",
+      "username": "@YutaMcStr",
+      "name": "#𝐅𝐋 Yuta 💠",
+      "first_start": "Kamis, 24 Desember 2026 pukul 14.42.28",
+      "last_start": "Kamis, 24 Desember 2026 pukul 14.42.29",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29401,8 +29411,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6343,
-  "total_users": 2783,
+  "total_start": 6344,
+  "total_users": 2784,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
