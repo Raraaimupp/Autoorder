@@ -27849,6 +27849,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8860802370",
+      "username": "@Yonzzstore",
+      "name": "Yonzz Keren",
+      "first_start": "Kamis, 24 Desember 2026 pukul 22.29.17",
+      "last_start": "Kamis, 24 Desember 2026 pukul 22.29.18",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29421,8 +29431,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6350,
-  "total_users": 2785,
+  "total_start": 6351,
+  "total_users": 2786,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
