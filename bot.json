@@ -27809,6 +27809,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8753233096",
+      "username": "@Shadow_reaper3",
+      "name": "乂𝑺𝑯𝑨𝑫𝑶𝑾 𝑹𝑬𝑨𝑷𝑬𝑹𖤍",
+      "first_start": "Kamis, 24 Desember 2026 pukul 09.29.35",
+      "last_start": "Kamis, 24 Desember 2026 pukul 09.29.35",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29382,7 +29392,7 @@
     }
   ],
   "total_start": 6339,
-  "total_users": 2781,
+  "total_users": 2782,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
