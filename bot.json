@@ -27819,6 +27819,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8771535435",
+      "username": "@SCOFIOLID",
+      "name": "🎭𓇢𓆸ᯓ𝗢𝗟𝗟'𝗔━ (⩇⩇:⩇⩇)𓇢𓆸🎭 ━ (⩇⩇:⩇⩇) 𝘿' 𝙇𝙪𝙘𝙖̀ 𝙇𝙚𝙭𝙪𝙯𝙚𓇢𓆸",
+      "first_start": "Kamis, 24 Desember 2026 pukul 12.55.29",
+      "last_start": "Kamis, 24 Desember 2026 pukul 12.55.30",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29391,8 +29401,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6341,
-  "total_users": 2782,
+  "total_start": 6342,
+  "total_users": 2783,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
