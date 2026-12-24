@@ -27839,6 +27839,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "2069575505",
+      "username": "@isalajahh",
+      "name": "𝗞𝗜𝗡𝗚 𝗦𝗔𝗟𝗭𝗭 #4Tos",
+      "first_start": "Kamis, 24 Desember 2026 pukul 18.20.38",
+      "last_start": "Kamis, 24 Desember 2026 pukul 18.20.39",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29411,8 +29421,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6346,
-  "total_users": 2784,
+  "total_start": 6347,
+  "total_users": 2785,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
