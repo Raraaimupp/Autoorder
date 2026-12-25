@@ -27879,6 +27879,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8470240749",
+      "username": "@fennxydev",
+      "name": "FennXy .",
+      "first_start": "Jumat, 25 Desember 2026 pukul 11.50.09",
+      "last_start": "Jumat, 25 Desember 2026 pukul 11.50.09",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29452,7 +29462,7 @@
     }
   ],
   "total_start": 6354,
-  "total_users": 2788,
+  "total_users": 2789,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
