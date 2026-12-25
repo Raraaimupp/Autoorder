@@ -27939,6 +27939,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "1330904506",
+      "username": "@finderbulan",
+      "name": "Buln Always AVREK",
+      "first_start": "Jumat, 25 Desember 2026 pukul 23.27.46",
+      "last_start": "Jumat, 25 Desember 2026 pukul 23.27.46",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29512,7 +29522,7 @@
     }
   ],
   "total_start": 6358,
-  "total_users": 2794,
+  "total_users": 2795,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
