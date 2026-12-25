@@ -27889,6 +27889,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8454701307",
+      "username": "@peanutcutes",
+      "name": "wan",
+      "first_start": "Jumat, 25 Desember 2026 pukul 17.34.40",
+      "last_start": "Jumat, 25 Desember 2026 pukul 17.34.42",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29461,8 +29471,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6354,
-  "total_users": 2789,
+  "total_start": 6355,
+  "total_users": 2790,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
