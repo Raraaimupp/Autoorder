@@ -27929,6 +27929,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "6616102255",
+      "username": "@farrkntl",
+      "name": "Yeo",
+      "first_start": "Jumat, 25 Desember 2026 pukul 22.50.15",
+      "last_start": "Jumat, 25 Desember 2026 pukul 22.50.15",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29501,8 +29511,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6357,
-  "total_users": 2793,
+  "total_start": 6358,
+  "total_users": 2794,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
