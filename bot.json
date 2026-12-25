@@ -27909,6 +27909,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "7405041561",
+      "username": "@amouristk",
+      "name": "ꪖꪀ𝘴ꪗꪖꫝ᭙ꪖꪀᧁ —",
+      "first_start": "Jumat, 25 Desember 2026 pukul 19.10.19",
+      "last_start": "Jumat, 25 Desember 2026 pukul 19.10.20",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29481,8 +29491,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6355,
-  "total_users": 2791,
+  "total_start": 6356,
+  "total_users": 2792,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
