@@ -27919,6 +27919,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8927400299",
+      "username": "@Maklomatix",
+      "name": "Ranzy @alifewithallah",
+      "first_start": "Jumat, 25 Desember 2026 pukul 19.36.21",
+      "last_start": "Jumat, 25 Desember 2026 pukul 19.36.22",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29491,8 +29501,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6356,
-  "total_users": 2792,
+  "total_start": 6357,
+  "total_users": 2793,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
