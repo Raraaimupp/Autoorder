@@ -27949,6 +27949,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8023059338",
+      "username": "@calixus",
+      "name": ".",
+      "first_start": "Sabtu, 26 Desember 2026 pukul 10.26.38",
+      "last_start": "Sabtu, 26 Desember 2026 pukul 10.26.38",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29522,7 +29532,7 @@
     }
   ],
   "total_start": 6358,
-  "total_users": 2795,
+  "total_users": 2796,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
