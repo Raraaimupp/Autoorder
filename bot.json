@@ -28049,6 +28049,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "1832392358",
+      "username": "@UnknownONN",
+      "name": "unknown ON",
+      "first_start": "Minggu, 27 Desember 2026 pukul 02.17.22",
+      "last_start": "Minggu, 27 Desember 2026 pukul 02.17.23",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29621,8 +29631,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6362,
-  "total_users": 2805,
+  "total_start": 6363,
+  "total_users": 2806,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
