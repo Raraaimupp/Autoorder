@@ -28039,6 +28039,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8463389404",
+      "username": "@UTAMADADUJIL",
+      "name": "Jil",
+      "first_start": "Minggu, 27 Desember 2026 pukul 01.16.14",
+      "last_start": "Minggu, 27 Desember 2026 pukul 01.16.18",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29612,7 +29622,7 @@
     }
   ],
   "total_start": 6362,
-  "total_users": 2804,
+  "total_users": 2805,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
