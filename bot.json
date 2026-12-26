@@ -28019,6 +28019,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8724033980",
+      "username": "@Nizam_Reals",
+      "name": "</> 𝙎𝙏𝘼𝙍𝘼 ﹤𝙉𝙞𝙯𝙖𝙢﹥ #𝟔𝟕 ☔",
+      "first_start": "Sabtu, 26 Desember 2026 pukul 21.33.16",
+      "last_start": "Sabtu, 26 Desember 2026 pukul 21.33.16",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29592,7 +29602,7 @@
     }
   ],
   "total_start": 6361,
-  "total_users": 2802,
+  "total_users": 2803,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
