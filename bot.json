@@ -27979,6 +27979,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "9079099420",
+      "username": "@Jacwok12",
+      "name": "Deleted Account",
+      "first_start": "Sabtu, 26 Desember 2026 pukul 16.11.02",
+      "last_start": "Sabtu, 26 Desember 2026 pukul 16.11.03",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29551,8 +29561,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6359,
-  "total_users": 2798,
+  "total_start": 6360,
+  "total_users": 2799,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
