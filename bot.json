@@ -27969,6 +27969,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "5173299116",
+      "username": "@Lintas_malam88",
+      "name": "Lintas Malam",
+      "first_start": "Sabtu, 26 Desember 2026 pukul 15.01.41",
+      "last_start": "Sabtu, 26 Desember 2026 pukul 15.01.41",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29542,7 +29552,7 @@
     }
   ],
   "total_start": 6359,
-  "total_users": 2797,
+  "total_users": 2798,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
