@@ -28149,6 +28149,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8829968479",
+      "username": "Tidak ada",
+      "name": "nanda Saputra nanda",
+      "first_start": "Minggu, 27 Desember 2026 pukul 20.23.02",
+      "last_start": "Minggu, 27 Desember 2026 pukul 20.23.03",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29721,8 +29731,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6369,
-  "total_users": 2815,
+  "total_start": 6370,
+  "total_users": 2816,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
