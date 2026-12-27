@@ -28159,6 +28159,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8117252789",
+      "username": "@INFINITExVOIDD",
+      "name": "RYUxVOID",
+      "first_start": "Minggu, 27 Desember 2026 pukul 23.00.03",
+      "last_start": "Minggu, 27 Desember 2026 pukul 23.00.07",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29732,7 +29742,7 @@
     }
   ],
   "total_start": 6370,
-  "total_users": 2816,
+  "total_users": 2817,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
