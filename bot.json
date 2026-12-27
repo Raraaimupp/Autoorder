@@ -28129,6 +28129,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8678484479",
+      "username": "Tidak ada",
+      "name": "Vinny",
+      "first_start": "Minggu, 27 Desember 2026 pukul 18.48.20",
+      "last_start": "Minggu, 27 Desember 2026 pukul 18.48.21",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29701,8 +29711,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6367,
-  "total_users": 2813,
+  "total_start": 6368,
+  "total_users": 2814,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
