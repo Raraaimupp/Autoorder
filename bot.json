@@ -28099,6 +28099,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8516699989",
+      "username": "@rehanx78666",
+      "name": "RED SQUAD OWNER 🚩",
+      "first_start": "Minggu, 27 Desember 2026 pukul 14.02.28",
+      "last_start": "Minggu, 27 Desember 2026 pukul 14.02.28",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29672,7 +29682,7 @@
     }
   ],
   "total_start": 6366,
-  "total_users": 2810,
+  "total_users": 2811,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
