@@ -28069,6 +28069,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "7533868268",
+      "username": "@GueTelegram",
+      "name": "ⵢмⴰⴰⵜн ⎈.zip",
+      "first_start": "Minggu, 27 Desember 2026 pukul 08.08.48",
+      "last_start": "Minggu, 27 Desember 2026 pukul 08.08.48",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29642,7 +29652,7 @@
     }
   ],
   "total_start": 6363,
-  "total_users": 2807,
+  "total_users": 2808,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
