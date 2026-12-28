@@ -28169,6 +28169,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8786658205",
+      "username": "@vallkecee",
+      "name": "⏤͟͟͞͞𝐃𝐇𝐏𝐊 || HAZZ DEV APK BUG",
+      "first_start": "Senin, 28 Desember 2026 pukul 10.04.57",
+      "last_start": "Senin, 28 Desember 2026 pukul 10.04.58",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29741,8 +29751,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6375,
-  "total_users": 2817,
+  "total_start": 6376,
+  "total_users": 2818,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
