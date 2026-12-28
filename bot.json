@@ -28209,6 +28209,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "1139319500",
+      "username": "@azkyytzy",
+      "name": "⋆ 𝐀𝐙𝐊𝐘. (00:00)",
+      "first_start": "Senin, 28 Desember 2026 pukul 13.44.47",
+      "last_start": "Senin, 28 Desember 2026 pukul 13.44.47",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29782,7 +29792,7 @@
     }
   ],
   "total_start": 6377,
-  "total_users": 2821,
+  "total_users": 2822,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
