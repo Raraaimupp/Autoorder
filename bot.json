@@ -28219,6 +28219,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "1855620458",
+      "username": "@yoosukatete",
+      "name": "〆 Kyvex",
+      "first_start": "Senin, 28 Desember 2026 pukul 14.22.02",
+      "last_start": "Senin, 28 Desember 2026 pukul 14.22.02",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29792,7 +29802,7 @@
     }
   ],
   "total_start": 6377,
-  "total_users": 2822,
+  "total_users": 2823,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
