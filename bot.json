@@ -28189,6 +28189,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "5095800101",
+      "username": "@ValzSukaTobrut",
+      "name": "ᯓ𝑽𝑨𝑳𝒁 𝑰𝑺 𝑯𝑬𝑹𝑬 #𝟒𝐓𝐨𝐬 𝘿' 𝙇𝙪𝙘𝙖̀ 𓇢𓆸 #𝘒3𝘣𝘪 𝐗 (⩇⩇:⩇⩇)",
+      "first_start": "Senin, 28 Desember 2026 pukul 13.02.26",
+      "last_start": "Senin, 28 Desember 2026 pukul 13.02.26",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29762,7 +29772,7 @@
     }
   ],
   "total_start": 6376,
-  "total_users": 2819,
+  "total_users": 2820,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
