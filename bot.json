@@ -28179,6 +28179,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8876828090",
+      "username": "@FIQI_STORE",
+      "name": "☬ 𝐹𝐼𝑄𝐼 𝑆𝑇𝑂𝑅𝐸 #1 5 0 亗",
+      "first_start": "Senin, 28 Desember 2026 pukul 11.03.50",
+      "last_start": "Senin, 28 Desember 2026 pukul 11.03.54",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29752,7 +29762,7 @@
     }
   ],
   "total_start": 6376,
-  "total_users": 2818,
+  "total_users": 2819,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
