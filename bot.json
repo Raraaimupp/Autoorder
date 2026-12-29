@@ -28269,6 +28269,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8971288288",
+      "username": "@Sakatamaukawin",
+      "name": "๋⎯꯭≛ 𝐒𝐀𝐊𝐀𝐓𝐀 ๋ 彡",
+      "first_start": "Selasa, 29 Desember 2026 pukul 23.19.17",
+      "last_start": "Selasa, 29 Desember 2026 pukul 23.19.17",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29842,7 +29852,7 @@
     }
   ],
   "total_start": 6381,
-  "total_users": 2827,
+  "total_users": 2828,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
