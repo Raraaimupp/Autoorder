@@ -28279,6 +28279,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8785447806",
+      "username": "@Empiremansx",
+      "name": "𝘓𝘰𝘷𝘦𝘳𝘯𝘹𝘱𝘪𝘳𝘦",
+      "first_start": "Rabu, 30 Desember 2026 pukul 06.19.12",
+      "last_start": "Rabu, 30 Desember 2026 pukul 06.19.12",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29852,7 +29862,7 @@
     }
   ],
   "total_start": 6381,
-  "total_users": 2828,
+  "total_users": 2829,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
