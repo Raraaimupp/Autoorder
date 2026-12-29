@@ -28249,6 +28249,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8367245336",
+      "username": "@SanoFanzNew",
+      "name": "𝐒𝐚𝐧𝐨𝐟𝐚𝐧𝐳.𝐄𝐱",
+      "first_start": "Selasa, 29 Desember 2026 pukul 11.07.37",
+      "last_start": "Selasa, 29 Desember 2026 pukul 11.07.38",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29821,8 +29831,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6379,
-  "total_users": 2825,
+  "total_start": 6380,
+  "total_users": 2826,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
