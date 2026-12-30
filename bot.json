@@ -28299,6 +28299,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "9282605609",
+      "username": "Tidak ada",
+      "name": "Unjzixu Shykfcxj",
+      "first_start": "Rabu, 30 Desember 2026 pukul 19.03.30",
+      "last_start": "Rabu, 30 Desember 2026 pukul 19.03.30",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29872,7 +29882,7 @@
     }
   ],
   "total_start": 6383,
-  "total_users": 2830,
+  "total_users": 2831,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
