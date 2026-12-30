@@ -28319,6 +28319,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "9184378437",
+      "username": "Tidak ada",
+      "name": "Jncfwxyazp Ijktomx",
+      "first_start": "Kamis, 31 Desember 2026 pukul 02.55.48",
+      "last_start": "Kamis, 31 Desember 2026 pukul 02.55.48",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29892,7 +29902,7 @@
     }
   ],
   "total_start": 6383,
-  "total_users": 2832,
+  "total_users": 2833,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
