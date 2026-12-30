@@ -28289,6 +28289,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8440330335",
+      "username": "@Maanspiw97",
+      "name": "⌥𝖃-𝖒𝖆𝖆𝖓𝖘𝖕𝖎𝖜 𝖔𝖋𝖋𝖈 ✘",
+      "first_start": "Rabu, 30 Desember 2026 pukul 13.22.54",
+      "last_start": "Rabu, 30 Desember 2026 pukul 13.22.55",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -29861,8 +29871,8 @@
       "at": 1797997641341
     }
   ],
-  "total_start": 6381,
-  "total_users": 2829,
+  "total_start": 6382,
+  "total_users": 2830,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
