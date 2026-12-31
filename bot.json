@@ -28339,6 +28339,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "1252822042",
+      "username": "@LuBawahanGw",
+      "name": "𝙄^𝙢 𝙍𝙮𝙤 𝘿' 𝙇𝙪𝙘𝙖̀ 𓇢𓆸",
+      "first_start": "Kamis, 31 Desember 2026 pukul 19.21.45",
+      "last_start": "Kamis, 31 Desember 2026 pukul 19.21.46",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -30007,8 +30017,8 @@
       "at": 1798717949697
     }
   ],
-  "total_start": 6385,
-  "total_users": 2834,
+  "total_start": 6386,
+  "total_users": 2835,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
