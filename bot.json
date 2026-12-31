@@ -28217,8 +28217,8 @@
       "first_start": "Senin, 28 Desember 2026 pukul 13.44.47",
       "last_start": "Senin, 28 Desember 2026 pukul 13.44.47",
       "total_start": 0,
-      "balance": 0,
-      "balance_updated_at": 0
+      "balance": 5000,
+      "balance_updated_at": 1798749731811
     },
     {
       "id": "1855620458",
@@ -28367,6 +28367,16 @@
       "first_start": "Jumat, 1 Januari 2027 pukul 01.55.31",
       "last_start": "Jumat, 1 Januari 2027 pukul 01.55.32",
       "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
+    },
+    {
+      "id": "9174130804",
+      "username": "@Rapzzx",
+      "name": "rapzzx",
+      "first_start": "Jumat, 1 Januari 2027 pukul 04.10.33",
+      "last_start": "Jumat, 1 Januari 2027 pukul 04.10.33",
+      "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
     }
@@ -30119,10 +30129,22 @@
       "source": "bot",
       "actor_id": null,
       "at": 1798721047767
+    },
+    {
+      "order_id": "REFUND-PNL17987495422781139319500",
+      "user_id": "1139319500",
+      "delta": 5000,
+      "before": 0,
+      "after": 5000,
+      "reason": "Refund pembatalan sebelum provisioning",
+      "kind": "credit",
+      "source": "bot",
+      "actor_id": null,
+      "at": 1798749731811
     }
   ],
   "total_start": 6388,
-  "total_users": 2837,
+  "total_users": 2838,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
