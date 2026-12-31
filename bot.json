@@ -28349,6 +28349,16 @@
       "total_start": 1,
       "balance": 2000,
       "balance_updated_at": 1798721047767
+    },
+    {
+      "id": "5950054913",
+      "username": "@danzflvrr4",
+      "name": "— Dànz kzstyle (9) 🇧🇷",
+      "first_start": "Kamis, 31 Desember 2026 pukul 23.19.08",
+      "last_start": "Kamis, 31 Desember 2026 pukul 23.19.15",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -30101,8 +30111,8 @@
       "at": 1798721047767
     }
   ],
-  "total_start": 6386,
-  "total_users": 2835,
+  "total_start": 6387,
+  "total_users": 2836,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
