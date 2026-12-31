@@ -28347,8 +28347,8 @@
       "first_start": "Kamis, 31 Desember 2026 pukul 19.21.45",
       "last_start": "Kamis, 31 Desember 2026 pukul 19.21.46",
       "total_start": 1,
-      "balance": 0,
-      "balance_updated_at": 1798720984581
+      "balance": 2000,
+      "balance_updated_at": 1798721047767
     }
   ],
   "groups": [
@@ -30087,6 +30087,18 @@
       "source": "balance",
       "actor_id": null,
       "at": 1798720984581
+    },
+    {
+      "order_id": "REFUND-PNL17987209818451252822042",
+      "user_id": "1252822042",
+      "delta": 2000,
+      "before": 0,
+      "after": 2000,
+      "reason": "Refund gagal create Panel 2GB",
+      "kind": "credit",
+      "source": "bot",
+      "actor_id": null,
+      "at": 1798721047767
     }
   ],
   "total_start": 6386,
