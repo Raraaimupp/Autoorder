@@ -28247,8 +28247,8 @@
       "first_start": "Selasa, 29 Desember 2026 pukul 06.05.41",
       "last_start": "Selasa, 29 Desember 2026 pukul 06.05.41",
       "total_start": 0,
-      "balance": 0,
-      "balance_updated_at": 1798794664970
+      "balance": 5000,
+      "balance_updated_at": 1798794707417
     },
     {
       "id": "8367245336",
@@ -30391,6 +30391,18 @@
       "source": "balance",
       "actor_id": null,
       "at": 1798794664970
+    },
+    {
+      "order_id": "REFUND-PNL17987946621938290191940",
+      "user_id": "8290191940",
+      "delta": 5000,
+      "before": 0,
+      "after": 5000,
+      "reason": "Refund gagal create Panel Unlimited",
+      "kind": "credit",
+      "source": "bot",
+      "actor_id": null,
+      "at": 1798794707417
     }
   ],
   "total_start": 6388,
