@@ -28379,6 +28379,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "9274414132",
+      "username": "Tidak ada",
+      "name": "Tffwzrodv Dhglwtag",
+      "first_start": "Jumat, 1 Januari 2027 pukul 08.44.18",
+      "last_start": "Jumat, 1 Januari 2027 pukul 08.44.18",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -30204,7 +30214,7 @@
     }
   ],
   "total_start": 6388,
-  "total_users": 2838,
+  "total_users": 2839,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
