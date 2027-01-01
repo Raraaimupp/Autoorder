@@ -28409,6 +28409,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "5009317269",
+      "username": "@RennOficiall",
+      "name": "—𝗿𝗲𝗻𝗻 〆 𝙧𝙚𝙖𝙡 々 𝙨𝙝𝙤𝙥𐂡",
+      "first_start": "Jumat, 1 Januari 2027 pukul 19.13.20",
+      "last_start": "Jumat, 1 Januari 2027 pukul 19.13.21",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -30581,8 +30591,8 @@
       "at": 1798802446721
     }
   ],
-  "total_start": 6389,
-  "total_users": 2841,
+  "total_start": 6390,
+  "total_users": 2842,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
