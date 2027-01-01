@@ -28389,6 +28389,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8800350107",
+      "username": "@Bibiiyyy",
+      "name": "𖤍 𝘽𝙄𝙗𝙞𝙞𝙮𝙮𝙮 𖤍 𝘿' 𝙇𝙪𝙘𝙖̀ 𓇢𓆸",
+      "first_start": "Jumat, 1 Januari 2027 pukul 17.02.45",
+      "last_start": "Jumat, 1 Januari 2027 pukul 17.02.45",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -30502,7 +30512,7 @@
     }
   ],
   "total_start": 6388,
-  "total_users": 2839,
+  "total_users": 2840,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
