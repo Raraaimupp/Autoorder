@@ -28399,6 +28399,16 @@
       "total_start": 0,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "8678287355",
+      "username": "@MonEx_Offc",
+      "name": "𝔸𝕤𝕚𝕤𝕥𝕖𝕟 ℙ𝕣𝕚𝕓𝕒𝕕𝕚 | ℍ𝕒𝕗𝕗𝕚𝕫",
+      "first_start": "Jumat, 1 Januari 2027 pukul 18.02.37",
+      "last_start": "Jumat, 1 Januari 2027 pukul 18.02.37",
+      "total_start": 0,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -30560,7 +30570,7 @@
     }
   ],
   "total_start": 6389,
-  "total_users": 2840,
+  "total_users": 2841,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
