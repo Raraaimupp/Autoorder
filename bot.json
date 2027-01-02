@@ -28419,6 +28419,16 @@
       "total_start": 1,
       "balance": 0,
       "balance_updated_at": 0
+    },
+    {
+      "id": "7359943782",
+      "username": "Tidak ada",
+      "name": "Fazil",
+      "first_start": "Sabtu, 2 Januari 2027 pukul 09.50.55",
+      "last_start": "Sabtu, 2 Januari 2027 pukul 09.50.56",
+      "total_start": 1,
+      "balance": 0,
+      "balance_updated_at": 0
     }
   ],
   "groups": [
@@ -30603,8 +30613,8 @@
       "at": 1798825529202
     }
   ],
-  "total_start": 6390,
-  "total_users": 2842,
+  "total_start": 6391,
+  "total_users": 2843,
   "total_groups": 22,
   "last_update": "Rabu, 30 September 2026 pukul 16.34.32"
 }
